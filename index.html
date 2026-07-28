@@ -1,0 +1,1169 @@
+<!DOCTYPE html>
+<html data-theme="dark" lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="theme-color" content="#07120d"/>
+<meta name="description" content="Lei nº 12.896/2026 — órgãos de assessoramento da PMMA, arts. 49 e 50. Lei seca comentada, mapas e 20 questões CEBRASPE."/>
+<title>PMMA • Órgãos de Assessoramento • Arts. 49 e 50</title>
+<style>
+    :root {
+      color-scheme: dark;
+      --bg: #06100c;
+      --bg-2: #0a1711;
+      --surface: rgba(18, 38, 28, .80);
+      --surface-solid: #10261c;
+      --surface-2: #173326;
+      --surface-3: #1e4030;
+      --text: #f5f3ea;
+      --muted: #b9c7be;
+      --line: rgba(238, 231, 201, .15);
+      --gold: #e8bd58;
+      --gold-2: #ffdf88;
+      --green: #57d38c;
+      --green-2: #b4f2cb;
+      --red: #ff827e;
+      --blue: #7bc6ff;
+      --shadow: 0 24px 70px rgba(0,0,0,.36);
+      --radius-xl: 28px;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --header-h: 72px;
+      --sidebar-w: 286px;
+      --font: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --serif: Georgia, "Times New Roman", serif;
+    }
+
+    html[data-theme="light"] {
+      color-scheme: light;
+      --bg: #f2f0e7;
+      --bg-2: #e8ecdf;
+      --surface: rgba(255,255,255,.86);
+      --surface-solid: #ffffff;
+      --surface-2: #eef5ec;
+      --surface-3: #e1eee5;
+      --text: #15221b;
+      --muted: #58665d;
+      --line: rgba(28, 55, 39, .15);
+      --gold: #9b6c00;
+      --gold-2: #7b5500;
+      --green: #167a43;
+      --green-2: #245c3a;
+      --red: #a73232;
+      --blue: #1a5f91;
+      --shadow: 0 22px 65px rgba(31, 51, 39, .12);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 18px); }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: var(--font);
+      color: var(--text);
+      background:
+        radial-gradient(circle at 14% 8%, rgba(87,211,140,.13), transparent 31rem),
+        radial-gradient(circle at 88% 10%, rgba(232,189,88,.11), transparent 27rem),
+        linear-gradient(160deg, var(--bg), var(--bg-2));
+      line-height: 1.62;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: .17;
+      background-image:
+        linear-gradient(rgba(255,255,255,.028) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.028) 1px, transparent 1px);
+      background-size: 34px 34px;
+      mask-image: linear-gradient(to bottom, #000 0%, transparent 82%);
+      z-index: -1;
+    }
+
+    a { color: inherit; }
+    button, input { font: inherit; }
+    button { color: inherit; }
+    ::selection { background: rgba(232,189,88,.34); color: var(--text); }
+    :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+    .skip-link {
+      position: fixed;
+      left: 12px;
+      top: -60px;
+      z-index: 9999;
+      padding: 10px 14px;
+      border-radius: 10px;
+      background: var(--gold);
+      color: #142017;
+      font-weight: 900;
+      transition: top .2s ease;
+    }
+    .skip-link:focus { top: 12px; }
+
+    .topbar {
+      position: fixed;
+      inset: 0 0 auto 0;
+      z-index: 50;
+      height: var(--header-h);
+      display: flex;
+      align-items: center;
+      border-bottom: 1px solid var(--line);
+      background: color-mix(in srgb, var(--bg) 78%, transparent);
+      backdrop-filter: blur(18px) saturate(140%);
+    }
+    .topbar-inner {
+      width: min(100% - 28px, 1500px);
+      margin: auto;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      min-width: 0;
+      text-decoration: none;
+    }
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      color: #0d1a12;
+      background: linear-gradient(135deg, var(--gold-2), var(--gold));
+      box-shadow: 0 8px 24px rgba(232,189,88,.22);
+      flex: 0 0 auto;
+    }
+    .brand-mark svg { width: 25px; height: 25px; }
+    .brand-copy { min-width: 0; }
+    .brand-copy strong { display:block; font-size: .92rem; letter-spacing:.05em; text-transform:uppercase; }
+    .brand-copy small { display:block; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+
+    .top-progress {
+      margin-left: auto;
+      min-width: 180px;
+      max-width: 290px;
+      width: 22vw;
+      display: grid;
+      gap: 5px;
+    }
+    .top-progress-row { display:flex; justify-content:space-between; color:var(--muted); font-size:.74rem; }
+    .progress-track { height: 6px; border-radius:999px; background:var(--line); overflow:hidden; }
+    .progress-bar { height:100%; width:0; background:linear-gradient(90deg,var(--green),var(--gold)); border-radius:999px; transition:width .18s ease; }
+
+    .toolbar { display:flex; gap:8px; }
+    .icon-btn {
+      width: 42px;
+      height: 42px;
+      display:grid;
+      place-items:center;
+      border-radius:13px;
+      border:1px solid var(--line);
+      background:var(--surface);
+      cursor:pointer;
+      transition:transform .18s ease, border-color .18s ease, background .18s ease;
+    }
+    .icon-btn:hover { transform:translateY(-2px); border-color:rgba(232,189,88,.5); background:var(--surface-2); }
+    .icon-btn svg { width:20px; height:20px; }
+
+    .shell {
+      width: min(100% - 28px, 1500px);
+      margin: 0 auto;
+      padding-top: calc(var(--header-h) + 22px);
+      display: grid;
+      grid-template-columns: var(--sidebar-w) minmax(0, 1fr);
+      gap: 24px;
+    }
+
+    .sidebar {
+      position: sticky;
+      top: calc(var(--header-h) + 18px);
+      height: calc(100vh - var(--header-h) - 36px);
+      overflow:auto;
+      padding: 18px;
+      border:1px solid var(--line);
+      border-radius:var(--radius-lg);
+      background:var(--surface);
+      backdrop-filter: blur(18px);
+      box-shadow: var(--shadow);
+    }
+    .sidebar::-webkit-scrollbar { width:8px; }
+    .sidebar::-webkit-scrollbar-thumb { background:var(--line); border-radius:999px; }
+    .sidebar-label { color:var(--gold); font-size:.72rem; font-weight:900; letter-spacing:.16em; text-transform:uppercase; }
+    .sidebar h2 { margin:6px 0 14px; font-size:1.14rem; }
+    .search-wrap { position:relative; margin-bottom:14px; }
+    .search-wrap svg { position:absolute; left:12px; top:50%; transform:translateY(-50%); width:17px; height:17px; color:var(--muted); }
+    .search-input {
+      width:100%;
+      border:1px solid var(--line);
+      border-radius:12px;
+      background:var(--surface-solid);
+      color:var(--text);
+      padding:10px 12px 10px 37px;
+      outline:none;
+    }
+    .search-input:focus { border-color:var(--gold); box-shadow:0 0 0 4px rgba(232,189,88,.1); }
+    .nav-list { list-style:none; padding:0; margin:0; display:grid; gap:5px; }
+    .nav-link {
+      display:flex;
+      align-items:center;
+      gap:9px;
+      padding:9px 10px;
+      border-radius:11px;
+      text-decoration:none;
+      color:var(--muted);
+      font-size:.88rem;
+      border:1px solid transparent;
+      transition:.18s ease;
+    }
+    .nav-link::before { content:""; width:7px; height:7px; border-radius:50%; background:var(--line); flex:0 0 auto; }
+    .nav-link:hover { color:var(--text); background:var(--surface-2); }
+    .nav-link.active { color:var(--text); background:linear-gradient(90deg,rgba(87,211,140,.14),rgba(232,189,88,.08)); border-color:rgba(87,211,140,.25); }
+    .nav-link.active::before { background:var(--gold); box-shadow:0 0 0 4px rgba(232,189,88,.12); }
+    .sidebar-footer { margin-top:16px; padding-top:14px; border-top:1px solid var(--line); color:var(--muted); font-size:.78rem; }
+    .kbd { display:inline-grid; place-items:center; min-width:22px; height:22px; padding:0 6px; border:1px solid var(--line); border-bottom-width:2px; border-radius:6px; background:var(--surface-solid); font-size:.7rem; font-weight:800; }
+
+    main { min-width:0; padding-bottom:100px; }
+    .section { scroll-margin-top: calc(var(--header-h) + 16px); margin-bottom:28px; }
+    .panel {
+      border:1px solid var(--line);
+      border-radius:var(--radius-xl);
+      background:var(--surface);
+      backdrop-filter:blur(16px);
+      box-shadow:var(--shadow);
+      overflow:hidden;
+    }
+    .panel-body { padding:clamp(22px,4vw,44px); }
+
+    .hero {
+      position:relative;
+      min-height:640px;
+      display:grid;
+      align-items:center;
+      overflow:hidden;
+      isolation:isolate;
+    }
+    .hero::before {
+      content:"";
+      position:absolute;
+      inset:-20%;
+      z-index:-3;
+      background:
+        radial-gradient(circle at 72% 26%, rgba(232,189,88,.22), transparent 20rem),
+        radial-gradient(circle at 28% 48%, rgba(87,211,140,.18), transparent 24rem),
+        conic-gradient(from 210deg at 70% 56%, transparent, rgba(87,211,140,.10), transparent 38%);
+      animation:drift 18s linear infinite alternate;
+    }
+    .hero::after {
+      content:"";
+      position:absolute;
+      inset:0;
+      z-index:-2;
+      background:
+        linear-gradient(90deg, color-mix(in srgb,var(--surface-solid) 96%,transparent) 0 51%, transparent 82%),
+        repeating-linear-gradient(132deg, transparent 0 40px, rgba(255,255,255,.018) 40px 41px);
+    }
+    .hero-grid { display:grid; grid-template-columns:1.06fr .94fr; gap:26px; align-items:center; }
+    .eyebrow { display:inline-flex; gap:8px; align-items:center; color:var(--gold-2); text-transform:uppercase; letter-spacing:.15em; font-size:.72rem; font-weight:900; }
+    .eyebrow::before { content:""; width:28px; height:2px; background:var(--gold); }
+    .hero h1 { margin:14px 0 14px; max-width:830px; font-size:clamp(2.65rem,6vw,5.9rem); line-height:.94; letter-spacing:-.058em; }
+    .hero h1 span { color:var(--gold); }
+    .hero-lead { max-width:760px; font-size:clamp(1rem,1.4vw,1.22rem); color:var(--muted); }
+    .hero-actions { display:flex; flex-wrap:wrap; gap:11px; margin-top:26px; }
+    .btn {
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:9px;
+      min-height:46px;
+      padding:0 18px;
+      border-radius:13px;
+      border:1px solid var(--line);
+      text-decoration:none;
+      cursor:pointer;
+      font-weight:850;
+      transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+    }
+    .btn:hover { transform:translateY(-2px); }
+    .btn-primary { background:linear-gradient(135deg,var(--gold-2),var(--gold)); color:#172015; border-color:transparent; box-shadow:0 13px 32px rgba(232,189,88,.2); }
+    .btn-secondary { background:var(--surface-solid); }
+    .btn svg { width:18px; height:18px; }
+    .hero-meta { display:flex; flex-wrap:wrap; gap:8px; margin-top:24px; }
+    .pill { display:inline-flex; align-items:center; gap:7px; padding:7px 11px; border-radius:999px; border:1px solid var(--line); background:rgba(0,0,0,.08); font-size:.78rem; color:var(--muted); }
+    .pill b { color:var(--text); }
+    .credit-line { margin-top:18px; color:var(--muted); font-size:.82rem; }
+    .credit-line strong { color:var(--gold-2); }
+
+    .soldier-stage {
+      position:relative;
+      min-height:510px;
+      display:grid;
+      place-items:center;
+    }
+    .soldier-stage::before {
+      content:"";
+      position:absolute;
+      width:min(470px,94%);
+      aspect-ratio:1;
+      border-radius:50%;
+      border:1px solid rgba(232,189,88,.22);
+      box-shadow:0 0 0 42px rgba(87,211,140,.035), 0 0 0 84px rgba(232,189,88,.022);
+    }
+    .soldier-svg { width:min(500px,100%); height:auto; position:relative; z-index:2; filter:drop-shadow(0 35px 34px rgba(0,0,0,.35)); }
+    .hero-badge {
+      position:absolute;
+      z-index:3;
+      min-width:145px;
+      padding:11px 13px;
+      border-radius:14px;
+      border:1px solid var(--line);
+      background:color-mix(in srgb,var(--surface-solid) 90%,transparent);
+      box-shadow:0 14px 35px rgba(0,0,0,.22);
+      backdrop-filter:blur(14px);
+      font-size:.78rem;
+    }
+    .hero-badge strong { display:block; color:var(--gold-2); font-size:.9rem; }
+    .hero-badge.b1 { top:10%; left:0; }
+    .hero-badge.b2 { top:31%; right:0; }
+    .hero-badge.b3 { bottom:18%; left:1%; }
+    .hero-badge.b4 { right:2%; bottom:5%; }
+
+    .section-heading { display:grid; gap:7px; margin-bottom:22px; }
+    .section-heading .index { color:var(--gold); font-weight:950; letter-spacing:.14em; text-transform:uppercase; font-size:.72rem; }
+    .section-heading h2 { margin:0; font-size:clamp(1.8rem,3.3vw,3rem); line-height:1.05; letter-spacing:-.035em; }
+    .section-heading p { margin:0; max-width:820px; color:var(--muted); }
+
+    .grid-2 { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+    .grid-3 { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+    .grid-4 { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; }
+    .card {
+      border:1px solid var(--line);
+      border-radius:var(--radius-lg);
+      background:var(--surface-solid);
+      padding:20px;
+      position:relative;
+      overflow:hidden;
+    }
+    .card::before { content:""; position:absolute; inset:0 auto 0 0; width:3px; background:linear-gradient(var(--gold),var(--green)); opacity:.72; }
+    .card-icon { width:44px; height:44px; border-radius:13px; display:grid; place-items:center; background:var(--surface-2); border:1px solid var(--line); margin-bottom:14px; color:var(--gold-2); font-weight:950; }
+    .card h3 { margin:0 0 8px; font-size:1.08rem; }
+    .card p { margin:0; color:var(--muted); }
+    .card .micro { margin-top:12px; font-size:.78rem; color:var(--green-2); font-weight:800; }
+
+    .law-box {
+      position:relative;
+      padding:28px 26px 26px 30px;
+      border-radius:var(--radius-lg);
+      border:1px solid rgba(232,189,88,.28);
+      background:linear-gradient(135deg,rgba(232,189,88,.10),transparent 50%),var(--surface-solid);
+      font-family:var(--serif);
+      font-size:clamp(1rem,1.6vw,1.16rem);
+      line-height:1.78;
+    }
+    .law-box::before { content:"LEI SECA"; position:absolute; top:0; right:18px; transform:translateY(-50%); padding:5px 10px; border-radius:999px; background:var(--gold); color:#132016; font-family:var(--font); font-size:.67rem; font-weight:950; letter-spacing:.12em; }
+    .law-box mark { background:rgba(232,189,88,.21); color:inherit; padding:0 .18em; border-radius:.2em; }
+    .law-note { margin-top:10px; color:var(--muted); font-family:var(--font); font-size:.78rem; font-style:italic; }
+
+    .callout {
+      display:grid;
+      grid-template-columns:auto 1fr;
+      gap:13px;
+      align-items:start;
+      padding:17px 18px;
+      border-radius:15px;
+      border:1px solid var(--line);
+      background:var(--surface-2);
+    }
+    .callout + .callout { margin-top:10px; }
+    .callout-icon { width:32px; height:32px; border-radius:10px; display:grid; place-items:center; background:rgba(232,189,88,.12); color:var(--gold-2); font-weight:950; }
+    .callout h3 { margin:0 0 4px; font-size:.96rem; }
+    .callout p { margin:0; color:var(--muted); font-size:.9rem; }
+    .callout.alert { border-color:rgba(255,130,126,.28); }
+    .callout.alert .callout-icon { color:var(--red); background:rgba(255,130,126,.12); }
+    .callout.success { border-color:rgba(87,211,140,.28); }
+    .callout.success .callout-icon { color:var(--green); background:rgba(87,211,140,.12); }
+
+    .formula {
+      margin-top:16px;
+      padding:18px;
+      border-radius:15px;
+      border:1px dashed rgba(232,189,88,.42);
+      background:linear-gradient(90deg,rgba(232,189,88,.08),rgba(87,211,140,.07));
+      text-align:center;
+      font-weight:950;
+      letter-spacing:.02em;
+    }
+
+    .compare {
+      display:grid;
+      grid-template-columns:1fr auto 1fr;
+      gap:14px;
+      align-items:stretch;
+    }
+    .compare-card { padding:22px; border-radius:18px; border:1px solid var(--line); background:var(--surface-solid); }
+    .compare-card h3 { margin:0 0 7px; }
+    .compare-card p { color:var(--muted); margin:0; }
+    .compare-card .tag { display:inline-flex; margin-bottom:12px; padding:5px 8px; border-radius:999px; background:rgba(87,211,140,.1); color:var(--green-2); font-size:.7rem; font-weight:900; text-transform:uppercase; letter-spacing:.12em; }
+    .compare-card.gold .tag { background:rgba(232,189,88,.12); color:var(--gold-2); }
+    .compare-vs { align-self:center; width:46px; height:46px; border-radius:50%; display:grid; place-items:center; background:var(--surface-2); border:1px solid var(--line); font-weight:950; color:var(--gold); }
+
+    .timeline { position:relative; display:grid; gap:12px; }
+    .timeline::before { content:""; position:absolute; left:18px; top:18px; bottom:18px; width:2px; background:linear-gradient(var(--gold),var(--green)); opacity:.55; }
+    .timeline-item { position:relative; display:grid; grid-template-columns:38px 1fr; gap:13px; align-items:start; }
+    .timeline-dot { width:38px; height:38px; z-index:1; border-radius:12px; display:grid; place-items:center; background:var(--surface-2); border:1px solid var(--line); color:var(--gold); font-weight:950; }
+    .timeline-content { padding:14px 16px; border:1px solid var(--line); border-radius:15px; background:var(--surface-solid); }
+    .timeline-content h3 { margin:0 0 4px; font-size:.98rem; }
+    .timeline-content p { margin:0; color:var(--muted); font-size:.88rem; }
+
+    .case-study {
+      border-radius:22px;
+      border:1px solid var(--line);
+      background:linear-gradient(145deg,rgba(87,211,140,.08),rgba(232,189,88,.06)),var(--surface-solid);
+      overflow:hidden;
+    }
+    .case-head { padding:22px 24px; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; gap:18px; align-items:flex-start; }
+    .case-head h3 { margin:0 0 5px; font-size:1.35rem; }
+    .case-head p { margin:0; color:var(--muted); }
+    .case-tag { flex:0 0 auto; padding:7px 10px; border-radius:999px; background:rgba(232,189,88,.11); color:var(--gold-2); font-size:.74rem; font-weight:900; }
+    .case-body { padding:22px 24px; }
+
+    .scenario-buttons { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+    .scenario-btn {
+      text-align:left;
+      min-height:110px;
+      padding:16px;
+      border:1px solid var(--line);
+      border-radius:15px;
+      background:var(--surface-solid);
+      cursor:pointer;
+      transition:.18s ease;
+    }
+    .scenario-btn:hover, .scenario-btn.active { transform:translateY(-2px); border-color:var(--gold); background:linear-gradient(135deg,rgba(232,189,88,.10),rgba(87,211,140,.06)),var(--surface-solid); }
+    .scenario-btn strong { display:block; color:var(--gold-2); margin-bottom:5px; }
+    .scenario-btn span { color:var(--muted); font-size:.86rem; }
+    .scenario-result { margin-top:14px; min-height:126px; padding:20px; border-radius:17px; border:1px solid var(--line); background:var(--surface-2); }
+    .scenario-result small { color:var(--gold); font-weight:950; text-transform:uppercase; letter-spacing:.13em; }
+    .scenario-result h3 { margin:8px 0 6px; }
+    .scenario-result p { margin:0; color:var(--muted); }
+
+    details { border:1px solid var(--line); border-radius:14px; background:var(--surface-solid); overflow:hidden; }
+    details + details { margin-top:10px; }
+    summary { cursor:pointer; list-style:none; padding:15px 17px; font-weight:850; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+    summary::-webkit-details-marker { display:none; }
+    summary::after { content:"+"; width:28px; height:28px; border-radius:9px; display:grid; place-items:center; background:var(--surface-2); color:var(--gold); transition:transform .18s ease; }
+    details[open] summary::after { transform:rotate(45deg); }
+    .details-content { padding:0 17px 17px; color:var(--muted); }
+
+    .cheat-table { width:100%; border-collapse:separate; border-spacing:0; overflow:hidden; border:1px solid var(--line); border-radius:16px; }
+    .cheat-table th, .cheat-table td { padding:13px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top; }
+    .cheat-table th { background:var(--surface-2); font-size:.75rem; text-transform:uppercase; letter-spacing:.11em; color:var(--gold-2); }
+    .cheat-table td { background:var(--surface-solid); font-size:.88rem; }
+    .cheat-table tr:last-child td { border-bottom:0; }
+
+    .quiz-toolbar { display:flex; gap:10px; flex-wrap:wrap; align-items:center; justify-content:space-between; margin-bottom:14px; }
+    .score { display:flex; align-items:center; gap:10px; padding:8px 11px; border-radius:999px; background:var(--surface-2); border:1px solid var(--line); font-size:.82rem; }
+    .score strong { color:var(--gold); }
+    .quiz-list { display:grid; gap:13px; }
+    .quiz-item { border:1px solid var(--line); border-radius:17px; background:var(--surface-solid); padding:18px; }
+    .quiz-q { display:grid; grid-template-columns:auto 1fr; gap:12px; align-items:start; }
+    .quiz-num { width:34px; height:34px; border-radius:11px; display:grid; place-items:center; background:var(--surface-2); border:1px solid var(--line); font-weight:950; color:var(--gold); }
+    .quiz-q p { margin:0; font-weight:750; }
+    .quiz-actions { display:flex; gap:8px; margin:14px 0 0 46px; flex-wrap:wrap; }
+    .quiz-btn { border:1px solid var(--line); background:var(--surface-2); padding:8px 13px; border-radius:10px; cursor:pointer; font-weight:850; }
+    .quiz-btn:hover { border-color:var(--gold); }
+    .quiz-btn.selected { background:rgba(232,189,88,.13); border-color:var(--gold); }
+    .feedback { margin:12px 0 0 46px; padding:12px; border-radius:12px; display:none; font-size:.88rem; }
+    .feedback.show { display:block; }
+    .feedback.ok { background:rgba(87,211,140,.10); border:1px solid rgba(87,211,140,.28); color:var(--green-2); }
+    .feedback.no { background:rgba(255,130,126,.09); border:1px solid rgba(255,130,126,.28); color:#ffc1bf; }
+    html[data-theme="light"] .feedback.no { color:#7c2424; }
+
+    .flash-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; }
+    .flashcard { min-height:190px; perspective:900px; cursor:pointer; }
+    .flash-inner { position:relative; width:100%; height:100%; min-height:190px; transition:transform .55s cubic-bezier(.2,.7,.2,1); transform-style:preserve-3d; }
+    .flashcard.flipped .flash-inner { transform:rotateY(180deg); }
+    .flash-face { position:absolute; inset:0; backface-visibility:hidden; border:1px solid var(--line); border-radius:18px; background:var(--surface-solid); padding:20px; display:flex; flex-direction:column; justify-content:space-between; }
+    .flash-back { transform:rotateY(180deg); background:linear-gradient(145deg,rgba(87,211,140,.12),rgba(232,189,88,.08)),var(--surface-solid); }
+    .flash-face small { color:var(--gold); font-weight:950; text-transform:uppercase; letter-spacing:.12em; }
+    .flash-face h3 { margin:10px 0 0; line-height:1.12; }
+    .flash-face p { margin:8px 0 0; color:var(--muted); }
+    .flash-hint { color:var(--muted); font-size:.74rem; }
+
+    .footer-card { text-align:center; padding:38px; }
+    .footer-card strong { display:block; font-size:1.24rem; }
+    .footer-card p { color:var(--muted); margin:7px auto 0; max-width:720px; }
+    .signature { margin-top:18px; display:inline-flex; align-items:center; gap:10px; padding:9px 14px; border-radius:999px; border:1px solid var(--line); background:var(--surface-solid); font-weight:900; }
+    .signature span { color:var(--gold); }
+
+    .toast {
+      position:fixed;
+      right:18px;
+      bottom:18px;
+      z-index:100;
+      max-width:min(420px,calc(100vw - 36px));
+      padding:13px 15px;
+      border-radius:13px;
+      border:1px solid var(--line);
+      background:var(--surface-solid);
+      box-shadow:var(--shadow);
+      transform:translateY(130%);
+      opacity:0;
+      transition:.28s ease;
+    }
+    .toast.show { transform:translateY(0); opacity:1; }
+    .mobile-menu { display:none; }
+    .hidden-search { display:none !important; }
+
+    @keyframes drift { to { transform:translate3d(3%,2%,0) rotate(3deg); } }
+    @keyframes pulse { 50% { transform:scale(1.05); opacity:.88; } }
+
+    @media (max-width:1100px) {
+      .shell { grid-template-columns:1fr; }
+      .sidebar { position:fixed; left:14px; right:14px; top:calc(var(--header-h) + 10px); height:auto; max-height:calc(100vh - var(--header-h) - 26px); z-index:45; transform:translateY(-130%); opacity:0; transition:.25s ease; }
+      .sidebar.open { transform:translateY(0); opacity:1; }
+      .mobile-menu { display:grid; }
+      .hero-grid { grid-template-columns:1fr; }
+      .soldier-stage { min-height:470px; }
+      .hero::after { background:linear-gradient(180deg,color-mix(in srgb,var(--surface-solid) 94%,transparent) 0 53%,transparent 88%); }
+      .top-progress { display:none; }
+    }
+
+    @media (max-width:800px) {
+      :root { --header-h:64px; }
+      .topbar-inner { width:min(100% - 18px,1500px); }
+      .brand-copy small { max-width:170px; }
+      .shell { width:min(100% - 16px,1500px); padding-top:calc(var(--header-h) + 14px); }
+      .panel-body { padding:20px; }
+      .hero { min-height:auto; }
+      .hero h1 { font-size:clamp(2.45rem,13vw,4.4rem); }
+      .grid-2, .grid-3, .grid-4, .scenario-buttons, .flash-grid { grid-template-columns:1fr; }
+      .compare { grid-template-columns:1fr; }
+      .compare-vs { margin:auto; }
+      .law-box { padding:24px 18px 20px; }
+      .hero-badge { min-width:124px; font-size:.7rem; }
+      .hero-badge strong { font-size:.8rem; }
+      .cheat-table { display:block; overflow-x:auto; }
+    }
+
+    @media (max-width:500px) {
+      .brand-copy strong { font-size:.76rem; }
+      .brand-copy small { display:none; }
+      .hero-actions .btn { width:100%; }
+      .hero-meta { display:grid; grid-template-columns:1fr 1fr; }
+      .pill { justify-content:center; }
+      .soldier-stage { min-height:390px; }
+      .hero-badge.b1 { top:3%; left:0; }
+      .hero-badge.b2 { top:28%; right:0; }
+      .hero-badge.b3 { bottom:18%; left:0; }
+      .hero-badge.b4 { bottom:2%; right:0; }
+      .quiz-actions, .feedback { margin-left:0; }
+      .quiz-q { grid-template-columns:1fr; }
+    }
+
+    @media (prefers-reduced-motion:reduce) {
+      *,*::before,*::after { animation-duration:.001ms !important; animation-iteration-count:1 !important; scroll-behavior:auto !important; transition-duration:.001ms !important; }
+    }
+
+    @media print {
+      :root { --text:#111; --muted:#444; --surface-solid:#fff; --surface:#fff; --surface-2:#f1f1f1; --line:#ccc; --gold:#7c5a00; --green:#1f6e41; }
+      body { background:#fff !important; color:#111; }
+      body::before,.topbar,.sidebar,.soldier-stage,.hero-actions,.quiz-actions,.toast { display:none !important; }
+      .shell { display:block; width:100%; padding:0; }
+      main { padding:0; }
+      .panel,.card,.law-box,.callout,details,.quiz-item,.flash-face,.case-study { box-shadow:none !important; backdrop-filter:none !important; break-inside:avoid; }
+      .hero { min-height:auto; }
+      .hero::before,.hero::after { display:none; }
+      .hero-grid { display:block; }
+      .section { margin-bottom:14px; }
+      .flashcard { min-height:auto; }
+      .flash-inner { transform:none !important; min-height:auto; }
+      .flash-face { position:static; backface-visibility:visible; }
+      .flash-back { transform:none; margin-top:6px; }
+    }
+  
+
+    .hero-badge.b5 { left:2%; bottom:2%; }
+    .hero-badge.b6 { right:1%; top:53%; }
+    .law-box .inciso { display:block; margin-top:12px; padding-left:1.35rem; text-indent:-1.35rem; }
+    .logic-strip { display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:center; margin-top:18px; padding:16px; border-radius:16px; border:1px dashed rgba(232,189,88,.42); background:linear-gradient(90deg,rgba(232,189,88,.08),rgba(87,211,140,.06)); font-weight:900; }
+    .logic-strip .token { padding:9px 12px; border-radius:12px; border:1px solid var(--line); background:var(--surface-solid); color:var(--gold-2); }
+    .logic-strip .arrow { color:var(--green); font-size:1.1rem; }
+    .calendar-demo { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:10px; margin-top:18px; }
+    .calendar-demo div { padding:14px 8px; text-align:center; border-radius:14px; border:1px solid var(--line); background:var(--surface-solid); }
+    .calendar-demo strong { display:block; color:var(--gold-2); font-size:1.15rem; }
+    .calendar-demo span { display:block; margin-top:4px; color:var(--muted); font-size:.78rem; }
+    .calendar-demo .start { border-color:rgba(87,211,140,.45); box-shadow:inset 0 0 0 1px rgba(87,211,140,.15); }
+    .split-rule { display:grid; grid-template-columns:1fr auto 1fr; gap:14px; align-items:stretch; margin-top:18px; }
+    .split-rule .mid { align-self:center; width:46px; height:46px; border-radius:50%; display:grid; place-items:center; background:var(--surface-2); border:1px solid var(--line); color:var(--gold); font-weight:950; }
+    .rule-card { padding:20px; border-radius:18px; border:1px solid var(--line); background:var(--surface-solid); }
+    .rule-card h3 { margin:0 0 7px; }
+    .rule-card p { margin:0; color:var(--muted); }
+    .rule-card strong { color:var(--gold-2); }
+    .decision-flow { display:grid; gap:12px; margin-top:18px; }
+    .decision-flow .step { display:grid; grid-template-columns:48px 1fr; gap:13px; align-items:center; padding:15px; border-radius:16px; border:1px solid var(--line); background:var(--surface-solid); }
+    .decision-flow .n { width:42px; height:42px; border-radius:13px; display:grid; place-items:center; background:linear-gradient(135deg,var(--gold-2),var(--gold)); color:#142017; font-weight:950; }
+    .decision-flow h3 { margin:0 0 3px; font-size:.98rem; }
+    .decision-flow p { margin:0; color:var(--muted); font-size:.88rem; }
+    @media (max-width:780px) {
+      .calendar-demo { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      .split-rule { grid-template-columns:1fr; }
+      .split-rule .mid { margin:auto; }
+      .hero-badge.b5,.hero-badge.b6 { display:none; }
+    }
+
+    .law-paragraph { display:block; margin-top:12px; }
+    .law-paragraph:first-child { margin-top:0; }
+    .law-amendment { display:block; margin-top:8px; color:var(--muted); font-family:var(--font); font-size:.78rem; font-style:italic; }
+    .revoked-line { display:block; margin-top:12px; padding:10px 12px; border-left:3px solid var(--red); border-radius:8px; background:rgba(255,130,126,.08); font-family:var(--font); color:var(--red); font-weight:900; }
+    .update-banner { margin-top:18px; padding:18px; border-radius:17px; border:1px solid rgba(232,189,88,.35); background:linear-gradient(135deg,rgba(232,189,88,.14),rgba(87,211,140,.08)); }
+    .update-banner strong { display:block; color:var(--gold-2); font-size:1.04rem; margin-bottom:5px; }
+    .update-banner p { margin:0; color:var(--muted); }
+    .stat-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin-top:18px; }
+    .stat { padding:18px; border:1px solid var(--line); border-radius:17px; background:var(--surface-solid); text-align:center; }
+    .stat strong { display:block; color:var(--gold-2); font-size:clamp(1.6rem,3vw,2.35rem); line-height:1; }
+    .stat span { display:block; margin-top:8px; color:var(--muted); font-size:.82rem; }
+    .memory-chain { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:10px; margin-top:18px; padding:18px; border:1px dashed rgba(232,189,88,.42); border-radius:16px; background:linear-gradient(90deg,rgba(232,189,88,.08),rgba(87,211,140,.06)); }
+    .memory-chain .step-token { padding:9px 12px; border:1px solid var(--line); border-radius:12px; background:var(--surface-solid); color:var(--gold-2); font-weight:900; }
+    .memory-chain .arrow { color:var(--green); font-weight:950; }
+    .check-list { list-style:none; padding:0; margin:16px 0 0; display:grid; gap:9px; }
+    .check-list li { position:relative; padding:11px 13px 11px 42px; border:1px solid var(--line); border-radius:13px; background:var(--surface-solid); color:var(--muted); }
+    .check-list li::before { content:'✓'; position:absolute; left:13px; top:10px; width:22px; height:22px; display:grid; place-items:center; border-radius:7px; background:rgba(87,211,140,.12); color:var(--green); font-weight:950; }
+    .source-note { margin-top:18px; padding:14px 16px; border-radius:14px; border:1px solid var(--line); background:var(--surface-2); color:var(--muted); font-size:.82rem; }
+    .ig-highlight { color:var(--gold-2); font-weight:950; letter-spacing:.03em; }
+    .mini-table { width:100%; border-collapse:separate; border-spacing:0; margin-top:18px; overflow:hidden; border:1px solid var(--line); border-radius:16px; }
+    .mini-table th,.mini-table td { padding:13px 14px; text-align:left; vertical-align:top; border-bottom:1px solid var(--line); }
+    .mini-table th { background:var(--surface-2); color:var(--gold-2); font-size:.74rem; text-transform:uppercase; letter-spacing:.1em; }
+    .mini-table td { background:var(--surface-solid); font-size:.88rem; }
+    .mini-table tr:last-child td { border-bottom:0; }
+    @media(max-width:800px){ .stat-grid{grid-template-columns:1fr;} }
+
+
+    .focus-card{margin-top:22px;padding:20px;border:1px solid rgba(232,189,88,.38);border-radius:22px;background:linear-gradient(145deg,rgba(232,189,88,.14),rgba(87,211,140,.09));box-shadow:inset 0 0 0 1px rgba(255,255,255,.025)}
+    .focus-top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}.focus-kicker{color:var(--gold-2);font-size:.72rem;font-weight:950;letter-spacing:.16em;text-transform:uppercase}.focus-card h2{margin:3px 0 0;font-size:1.08rem}.timer-display{margin:12px 0 14px;font-variant-numeric:tabular-nums;font-size:clamp(3.1rem,8vw,5.9rem);line-height:.92;font-weight:1000;letter-spacing:-.06em;color:var(--gold-2);text-shadow:0 10px 35px rgba(232,189,88,.16)}
+    .timer-controls,.timer-presets{display:flex;flex-wrap:wrap;gap:9px}.timer-controls button,.timer-presets button{border:1px solid var(--line);border-radius:12px;background:var(--surface-solid);padding:10px 13px;cursor:pointer;font-weight:900;transition:.18s ease}.timer-controls button:hover,.timer-presets button:hover{transform:translateY(-2px);border-color:rgba(232,189,88,.55)}.timer-controls .primary{background:linear-gradient(135deg,var(--gold-2),var(--gold));color:#142017;border-color:transparent}.timer-presets{margin-top:10px}.timer-presets button.active{border-color:var(--green);color:var(--green);background:rgba(87,211,140,.09)}
+    .timer-status{margin-top:10px;color:var(--muted);font-size:.82rem}.timer-ring{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;border:5px solid var(--line);border-top-color:var(--gold);color:var(--gold-2);font-weight:950;flex:0 0 auto}.timer-ring.running{animation:spin 1.15s linear infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .route-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px}.route-step{padding:16px;border-radius:16px;border:1px solid var(--line);background:var(--surface-solid)}.route-step b{display:block;color:var(--gold-2);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}.route-step strong{display:block;margin:4px 0 5px}.route-step p{margin:0;color:var(--muted);font-size:.82rem}
+    .age-board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:18px}.age-column{padding:20px;border:1px solid var(--line);border-radius:18px;background:var(--surface-solid)}.age-column h3{margin:0 0 12px}.age-row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line)}.age-row:first-of-type{border-top:0}.age-row span{color:var(--muted)}.age-row strong{color:var(--gold-2);white-space:nowrap}
+    .cause-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}.cause-card{padding:17px;border:1px solid var(--line);border-radius:16px;background:var(--surface-solid)}.cause-card .roman{display:inline-grid;place-items:center;min-width:38px;height:38px;padding:0 10px;border-radius:11px;background:linear-gradient(135deg,var(--gold-2),var(--gold));color:#142017;font-weight:950}.cause-card h3{margin:10px 0 5px}.cause-card p{margin:0;color:var(--muted);font-size:.86rem}.cause-card.no-nexus{border-color:rgba(255,130,126,.35);background:linear-gradient(145deg,var(--surface-solid),rgba(255,130,126,.06))}
+    .result-split{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}.result-box{padding:22px;border:1px solid var(--line);border-radius:20px;background:var(--surface-solid)}.result-box.good{border-color:rgba(87,211,140,.38)}.result-box.warn{border-color:rgba(255,130,126,.35)}.result-box small{font-weight:950;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}.result-box h3{margin:6px 0}.result-box .big-result{font-size:clamp(1.5rem,4vw,2.4rem);font-weight:1000;color:var(--gold-2)}.result-box ul{margin:12px 0 0;padding-left:20px;color:var(--muted)}
+    .legal-note{margin-top:16px;padding:16px 18px;border-radius:16px;border:1px solid rgba(123,198,255,.28);background:rgba(123,198,255,.07)}.legal-note strong{color:var(--blue)}.legal-note p{margin:4px 0 0;color:var(--muted)}
+    .mini-flow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}.mini-flow span{padding:10px 13px;border-radius:12px;border:1px solid var(--line);background:var(--surface-solid);font-weight:900}.mini-flow i{font-style:normal;color:var(--green);font-weight:1000}
+    @media(max-width:900px){.route-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.age-board,.cause-grid,.result-split{grid-template-columns:1fr}}
+    @media(max-width:520px){.route-grid{grid-template-columns:1fr}.focus-top{align-items:center}.timer-ring{width:48px;height:48px}.timer-controls button,.timer-presets button{flex:1}.timer-display{font-size:3.35rem}}
+
+
+    /* ===== LEI SECA COMENTADA — VERSÃO APERFEIÇOADA ===== */
+    .annotated-law { display:grid; gap:14px; }
+    .law-unit {
+      position:relative;
+      overflow:hidden;
+      border:1px solid var(--line);
+      border-radius:20px;
+      background:var(--surface-solid);
+      box-shadow:inset 0 1px 0 rgba(255,255,255,.025);
+    }
+    .law-unit::before {
+      content:"";
+      position:absolute;
+      inset:0 auto 0 0;
+      width:4px;
+      background:linear-gradient(var(--gold),var(--green));
+    }
+    .law-unit.caput::before { width:6px; background:linear-gradient(var(--gold-2),var(--gold)); }
+    .law-unit.no-nexus::before { background:linear-gradient(var(--red),var(--gold)); }
+    .law-unit.special::before { background:linear-gradient(var(--blue),var(--green)); }
+    .law-text {
+      position:relative;
+      padding:23px 24px 20px 29px;
+      font-family:var(--serif);
+      font-size:clamp(.98rem,1.5vw,1.12rem);
+      line-height:1.78;
+      background:linear-gradient(135deg,rgba(232,189,88,.075),transparent 52%);
+    }
+    .law-unit.caput .law-text { padding-top:28px; }
+    .law-unit.caput .law-text::after {
+      content:"LEI SECA";
+      position:absolute;
+      top:10px;
+      right:14px;
+      padding:4px 9px;
+      border-radius:999px;
+      background:rgba(232,189,88,.14);
+      color:var(--gold-2);
+      font-family:var(--font);
+      font-size:.62rem;
+      font-weight:950;
+      letter-spacing:.13em;
+    }
+    .law-text mark { background:rgba(232,189,88,.22); color:inherit; padding:0 .18em; border-radius:.2em; }
+    .law-ref {
+      display:inline-grid;
+      place-items:center;
+      min-width:38px;
+      min-height:30px;
+      margin-right:7px;
+      padding:3px 9px;
+      border-radius:10px;
+      background:linear-gradient(135deg,var(--gold-2),var(--gold));
+      color:#142017;
+      font-family:var(--font);
+      font-size:.76rem;
+      font-weight:1000;
+      vertical-align:middle;
+    }
+    .law-unit.no-nexus .law-ref { background:linear-gradient(135deg,#ffb0ad,var(--red)); }
+    .law-unit.special .law-ref { background:linear-gradient(135deg,#bde4ff,var(--blue)); }
+    .amendment-line {
+      display:block;
+      margin-top:8px;
+      color:var(--muted);
+      font-family:var(--font);
+      font-size:.76rem;
+      font-style:italic;
+    }
+    .prof-comment {
+      display:grid;
+      grid-template-columns:auto 1fr;
+      gap:13px;
+      align-items:start;
+      padding:16px 20px 18px 24px;
+      border-top:1px solid var(--line);
+      background:linear-gradient(90deg,rgba(87,211,140,.07),rgba(123,198,255,.035));
+    }
+    .prof-comment.alert { background:linear-gradient(90deg,rgba(255,130,126,.08),rgba(232,189,88,.04)); }
+    .comment-badge {
+      min-width:38px;
+      height:38px;
+      display:grid;
+      place-items:center;
+      border-radius:12px;
+      border:1px solid rgba(87,211,140,.25);
+      background:rgba(87,211,140,.11);
+      color:var(--green);
+      font-weight:1000;
+    }
+    .prof-comment.alert .comment-badge { border-color:rgba(255,130,126,.25); background:rgba(255,130,126,.1); color:var(--red); }
+    .comment-copy strong { display:block; margin-bottom:3px; color:var(--green-2); font-size:.83rem; letter-spacing:.08em; text-transform:uppercase; }
+    .prof-comment.alert .comment-copy strong { color:var(--red); }
+    .comment-copy p { margin:0; color:var(--muted); font-size:.91rem; }
+    .comment-copy p + p { margin-top:7px; }
+    .comment-copy b { color:var(--text); }
+    .joint-explanation {
+      margin-top:18px;
+      padding:20px;
+      border:1px solid rgba(123,198,255,.26);
+      border-radius:18px;
+      background:linear-gradient(135deg,rgba(123,198,255,.08),rgba(87,211,140,.055));
+    }
+    .joint-explanation .joint-label { color:var(--blue); font-size:.72rem; font-weight:950; letter-spacing:.14em; text-transform:uppercase; }
+    .joint-explanation h3 { margin:5px 0 7px; }
+    .joint-explanation p { margin:0; color:var(--muted); }
+    .joint-explanation p + p { margin-top:8px; }
+
+    .salary-decision {
+      margin-top:20px;
+      padding:22px;
+      border:1px solid var(--line);
+      border-radius:22px;
+      background:linear-gradient(145deg,rgba(87,211,140,.075),rgba(232,189,88,.06)),var(--surface-solid);
+    }
+    .salary-decision-head { display:flex; justify-content:space-between; gap:16px; align-items:flex-start; margin-bottom:16px; }
+    .salary-decision-head h3 { margin:0 0 4px; font-size:1.3rem; }
+    .salary-decision-head p { margin:0; color:var(--muted); }
+    .salary-chip { flex:0 0 auto; padding:6px 10px; border-radius:999px; background:rgba(232,189,88,.12); color:var(--gold-2); font-size:.72rem; font-weight:950; }
+    .salary-steps { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+    .salary-step { padding:15px; border:1px solid var(--line); border-radius:15px; background:var(--surface-solid); }
+    .salary-step b { display:block; color:var(--gold-2); font-size:.74rem; text-transform:uppercase; letter-spacing:.1em; }
+    .salary-step strong { display:block; margin:5px 0 4px; }
+    .salary-step p { margin:0; color:var(--muted); font-size:.84rem; }
+
+    .incapacity-map { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:10px; margin-top:18px; }
+    .incapacity-node {
+      position:relative;
+      min-height:190px;
+      padding:16px;
+      border:1px solid rgba(87,211,140,.3);
+      border-radius:17px;
+      background:linear-gradient(160deg,rgba(87,211,140,.08),transparent 55%),var(--surface-solid);
+    }
+    .incapacity-node.no-nexus { border-color:rgba(255,130,126,.35); background:linear-gradient(160deg,rgba(255,130,126,.09),transparent 55%),var(--surface-solid); }
+    .incapacity-node .node-id { display:inline-grid; place-items:center; min-width:34px; height:34px; padding:0 9px; border-radius:10px; background:rgba(87,211,140,.14); color:var(--green); font-weight:1000; }
+    .incapacity-node.no-nexus .node-id { background:rgba(255,130,126,.13); color:var(--red); }
+    .incapacity-node h4 { margin:10px 0 5px; font-size:.94rem; }
+    .incapacity-node p { margin:0; color:var(--muted); font-size:.79rem; }
+    .node-outcome { margin-top:12px; padding-top:10px; border-top:1px solid var(--line); color:var(--green-2); font-weight:950; font-size:.77rem; }
+    .incapacity-node.no-nexus .node-outcome { color:var(--red); }
+
+    .salary-outcomes { display:grid; grid-template-columns:2fr 1fr; gap:14px; margin-top:15px; }
+    .outcome-card { padding:22px; border-radius:20px; border:1px solid var(--line); background:var(--surface-solid); }
+    .outcome-card.integral { border-color:rgba(87,211,140,.4); box-shadow:inset 0 0 0 1px rgba(87,211,140,.07); }
+    .outcome-card.proportional { border-color:rgba(255,130,126,.4); box-shadow:inset 0 0 0 1px rgba(255,130,126,.06); }
+    .outcome-card .outcome-label { font-size:.72rem; font-weight:950; letter-spacing:.13em; text-transform:uppercase; color:var(--muted); }
+    .outcome-card h3 { margin:5px 0 8px; font-size:clamp(1.4rem,3.2vw,2.3rem); line-height:1; color:var(--gold-2); }
+    .outcome-card ul { margin:10px 0 0; padding-left:19px; color:var(--muted); }
+    .outcome-card li + li { margin-top:5px; }
+
+    .cause-selector { margin-top:18px; padding:20px; border-radius:20px; border:1px dashed rgba(232,189,88,.42); background:rgba(232,189,88,.045); }
+    .cause-selector h3 { margin:0 0 4px; }
+    .cause-selector > p { margin:0; color:var(--muted); }
+    .cause-buttons { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:9px; margin-top:14px; }
+    .cause-button { min-height:84px; padding:11px; text-align:left; border:1px solid var(--line); border-radius:13px; background:var(--surface-solid); cursor:pointer; color:var(--text); transition:.18s ease; }
+    .cause-button:hover,.cause-button.active { transform:translateY(-2px); border-color:var(--gold); background:var(--surface-2); }
+    .cause-button b { display:block; color:var(--gold-2); font-size:.73rem; text-transform:uppercase; letter-spacing:.08em; }
+    .cause-button span { display:block; margin-top:3px; color:var(--muted); font-size:.76rem; }
+    .cause-answer { margin-top:12px; padding:16px; border-radius:15px; border:1px solid var(--line); background:var(--surface-solid); }
+    .cause-answer strong { display:block; color:var(--gold-2); }
+    .cause-answer p { margin:4px 0 0; color:var(--muted); }
+
+    .micro-comparison { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:15px; }
+    .micro-comparison article { padding:16px; border:1px solid var(--line); border-radius:15px; background:var(--surface-solid); }
+    .micro-comparison h4 { margin:0 0 5px; }
+    .micro-comparison p { margin:0; color:var(--muted); font-size:.86rem; }
+
+    @media(max-width:1100px){
+      .incapacity-map,.cause-buttons{grid-template-columns:repeat(2,minmax(0,1fr));}
+      .salary-steps{grid-template-columns:1fr;}
+    }
+    @media(max-width:780px){
+      .salary-outcomes,.micro-comparison{grid-template-columns:1fr;}
+      .salary-decision-head{display:block;}
+      .salary-chip{display:inline-flex;margin-top:10px;}
+      .prof-comment{grid-template-columns:1fr;}
+      .comment-badge{width:38px;}
+    }
+    @media(max-width:520px){
+      .incapacity-map,.cause-buttons{grid-template-columns:1fr;}
+      .law-text{padding:22px 17px 18px 22px;}
+      .prof-comment{padding:15px 17px 17px 21px;}
+      .law-unit.caput .law-text::after{position:static;display:inline-flex;margin-left:7px;vertical-align:middle;}
+    }
+
+
+
+    /* ===== COMPONENTES ESPECÍFICOS — ARTS. 131 E 132 ===== */
+    .concept-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin-top:18px}
+    .concept-card{padding:19px;border:1px solid var(--line);border-radius:18px;background:var(--surface-solid);position:relative;overflow:hidden}
+    .concept-card::after{content:"";position:absolute;inset:auto -32px -32px auto;width:90px;height:90px;border-radius:50%;background:rgba(232,189,88,.06)}
+    .concept-card .concept-id{display:inline-grid;place-items:center;min-width:38px;height:38px;padding:0 9px;border-radius:11px;background:rgba(232,189,88,.12);color:var(--gold-2);font-weight:1000}
+    .concept-card h3{margin:10px 0 6px;font-size:1rem}.concept-card p{margin:0;color:var(--muted);font-size:.86rem}
+    .concept-card small{display:block;margin-top:10px;color:var(--blue);font-weight:850}
+    .decision-lane{display:grid;gap:12px;margin-top:18px}
+    .decision-row{display:grid;grid-template-columns:165px 36px 1fr;align-items:stretch;gap:10px}
+    .decision-condition,.decision-result{padding:16px;border:1px solid var(--line);border-radius:15px;background:var(--surface-solid)}
+    .decision-condition{font-weight:900;color:var(--gold-2)}
+    .decision-result strong{display:block;margin-bottom:4px}.decision-result p{margin:0;color:var(--muted);font-size:.86rem}
+    .decision-arrow{display:grid;place-items:center;color:var(--green);font-size:1.25rem;font-weight:1000}
+    .role-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px}
+    .role-step{padding:18px;border:1px solid var(--line);border-radius:17px;background:var(--surface-solid);position:relative}
+    .role-step:not(:last-child)::after{content:"→";position:absolute;right:-19px;top:50%;transform:translateY(-50%);color:var(--gold);font-size:1.25rem;font-weight:1000;z-index:2}
+    .role-step b{display:block;color:var(--gold-2);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase}.role-step strong{display:block;margin:5px 0}.role-step p{margin:0;color:var(--muted);font-size:.82rem}
+    .statute-vs-context{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+    .context-box{padding:21px;border:1px solid var(--line);border-radius:18px;background:var(--surface-solid)}
+    .context-box.statute{border-color:rgba(232,189,88,.34)}.context-box.update{border-color:rgba(123,198,255,.3)}
+    .context-box small{font-weight:950;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+    .context-box h3{margin:6px 0 8px}.context-box p{margin:0;color:var(--muted)}.context-box p+p{margin-top:8px}
+    .source-links{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}.source-links a{padding:7px 10px;border-radius:999px;border:1px solid var(--line);background:var(--surface-2);text-decoration:none;color:var(--blue);font-size:.76rem;font-weight:850}
+    .source-links a:hover{border-color:var(--blue)}
+    .scenario-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:16px}
+    .scenario-tab{min-height:96px;padding:13px;border:1px solid var(--line);border-radius:14px;background:var(--surface-solid);text-align:left;cursor:pointer;color:var(--text);transition:.18s ease}
+    .scenario-tab:hover,.scenario-tab.active{transform:translateY(-2px);border-color:var(--gold);background:var(--surface-2)}
+    .scenario-tab b{display:block;color:var(--gold-2);font-size:.75rem;text-transform:uppercase;letter-spacing:.08em}.scenario-tab span{display:block;margin-top:4px;color:var(--muted);font-size:.78rem}
+    .scenario-output{margin-top:12px;padding:18px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(135deg,rgba(87,211,140,.07),rgba(232,189,88,.05)),var(--surface-solid)}
+    .scenario-output strong{display:block;color:var(--gold-2)}.scenario-output p{margin:5px 0 0;color:var(--muted)}
+    .literal-highlight{font-weight:900;color:var(--gold-2)}
+    .details-body{padding:0 17px 17px;color:var(--muted)}.details-body p{margin:0}.micro-note{margin-top:10px;padding:12px 14px;border-left:3px solid var(--blue);background:rgba(123,198,255,.06);color:var(--muted);font-size:.84rem}
+    @media(max-width:1000px){.concept-grid,.scenario-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.role-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.role-step:not(:last-child)::after{display:none}}
+    @media(max-width:760px){.decision-row{grid-template-columns:1fr}.decision-arrow{transform:rotate(90deg)}.statute-vs-context{grid-template-columns:1fr}.concept-grid,.scenario-tabs,.role-flow{grid-template-columns:1fr}}
+
+
+    /* ===== COMPONENTES ESPECÍFICOS — ÓRGÃOS DE ASSESSORAMENTO ===== */
+    .macro-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:18px}
+    .macro-card{min-height:190px;padding:18px;border:1px solid var(--line);border-radius:18px;background:var(--surface-solid);position:relative;overflow:hidden}
+    .macro-card::after{content:"";position:absolute;right:-35px;bottom:-35px;width:110px;height:110px;border-radius:50%;background:rgba(232,189,88,.055)}
+    .macro-card.active{border-color:rgba(232,189,88,.58);background:linear-gradient(150deg,rgba(232,189,88,.15),rgba(87,211,140,.055)),var(--surface-solid);box-shadow:inset 0 0 0 1px rgba(232,189,88,.09)}
+    .macro-card.done{border-color:rgba(87,211,140,.4)}
+    .macro-card .roman{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--surface-2);color:var(--gold-2);font-weight:1000}
+    .macro-card h3{margin:11px 0 5px;font-size:1rem}.macro-card p{margin:0;color:var(--muted);font-size:.83rem}.macro-card small{display:block;margin-top:11px;color:var(--green-2);font-weight:850}
+    .macro-card.active small{color:var(--gold-2)}
+    .direction-map{display:grid;grid-template-columns:1fr auto 1.15fr auto 1fr;gap:12px;align-items:stretch;margin-top:18px}
+    .direction-node{padding:20px;border:1px solid var(--line);border-radius:18px;background:var(--surface-solid)}
+    .direction-node h3{margin:0 0 7px}.direction-node p{margin:0;color:var(--muted);font-size:.88rem}.direction-node b{color:var(--gold-2)}
+    .direction-arrow{display:grid;place-items:center;color:var(--green);font-size:1.45rem;font-weight:1000}
+    .org-chart{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+    .org-column{padding:20px;border:1px solid var(--line);border-radius:19px;background:var(--surface-solid)}
+    .org-column .org-label{color:var(--gold-2);font-size:.72rem;font-weight:950;letter-spacing:.13em;text-transform:uppercase}
+    .org-column h3{margin:5px 0 11px}.org-column ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}.org-column li{padding:9px 10px;border:1px solid var(--line);border-radius:11px;background:var(--surface-2);font-size:.84rem}
+    .verb-cloud{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}.verb-cloud span{padding:9px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface-solid);font-weight:900;color:var(--gold-2);font-size:.82rem}
+    .number-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:16px}
+    .number-card{padding:16px;border:1px solid var(--line);border-radius:15px;background:var(--surface-solid);text-align:center}.number-card strong{display:block;font-size:1.55rem;color:var(--gold-2);line-height:1}.number-card span{display:block;margin-top:7px;color:var(--muted);font-size:.78rem}
+    .literal-list{display:grid;gap:8px;margin-top:14px}.literal-row{display:grid;grid-template-columns:46px 1fr;gap:11px;align-items:start;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--surface-solid)}
+    .literal-row b{display:grid;place-items:center;min-height:36px;border-radius:10px;background:var(--surface-2);color:var(--gold-2)}.literal-row p{margin:0;color:var(--muted)}
+    .structure-patterns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+    .pattern-card{padding:21px;border:1px solid var(--line);border-radius:19px;background:var(--surface-solid)}.pattern-card h3{margin:0 0 7px}.pattern-card p{margin:0;color:var(--muted)}.pattern-card strong{color:var(--gold-2)}
+    .pattern-card.green{border-color:rgba(87,211,140,.35)}.pattern-card.gold{border-color:rgba(232,189,88,.4)}.pattern-card.blue{border-color:rgba(123,198,255,.32)}
+    .mission-board{margin:18px 0;padding:23px;border:1px solid rgba(232,189,88,.38);border-radius:22px;background:linear-gradient(145deg,rgba(232,189,88,.12),rgba(87,211,140,.07)),var(--surface-solid)}
+    .mission-top{display:flex;justify-content:space-between;gap:18px;align-items:flex-start}.mission-kicker{color:var(--gold-2);font-size:.72rem;font-weight:950;letter-spacing:.15em;text-transform:uppercase}.mission-board h3{margin:5px 0 4px;font-size:1.4rem}.mission-board p{margin:0;color:var(--muted)}
+    .mission-score{flex:0 0 auto;min-width:108px;padding:13px;border:1px solid var(--line);border-radius:15px;background:var(--surface-2);text-align:center}.mission-score strong{display:block;font-size:2rem;line-height:1;color:var(--gold-2)}.mission-score span{font-size:.72rem;color:var(--muted)}
+    .mission-meter{height:12px;margin-top:15px;border-radius:999px;background:var(--line);overflow:hidden}.mission-meter>div{height:100%;width:0;background:linear-gradient(90deg,var(--red),var(--gold),var(--green));transition:width .3s ease}
+    .mission-result{display:none;margin-top:15px;padding:17px;border-radius:15px;border:1px solid var(--line)}.mission-result.show{display:block}.mission-result.pass{border-color:rgba(87,211,140,.4);background:rgba(87,211,140,.09)}.mission-result.fail{border-color:rgba(255,130,126,.38);background:rgba(255,130,126,.08)}.mission-result strong{display:block;font-size:1.05rem}.mission-result p{margin:5px 0 0}
+    .quiz-btn:disabled{cursor:not-allowed;opacity:.72}.quiz-item.answered.correct{border-color:rgba(87,211,140,.38);box-shadow:inset 0 0 0 1px rgba(87,211,140,.06)}.quiz-item.answered.incorrect{border-color:rgba(255,130,126,.38);box-shadow:inset 0 0 0 1px rgba(255,130,126,.05)}
+    .quiz-btn.selected.correct-choice{border-color:rgba(87,211,140,.58);background:rgba(87,211,140,.13);color:var(--green-2)}.quiz-btn.selected.incorrect-choice{border-color:rgba(255,130,126,.58);background:rgba(255,130,126,.12);color:#ffc1bf}html[data-theme="light"] .quiz-btn.selected.incorrect-choice{color:#7c2424}
+    .finalize-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:flex-end;margin-top:16px}.answered-count{color:var(--muted);font-size:.86rem}.answered-count strong{color:var(--gold-2)}.result-button-hidden{display:none!important}
+    .hero-network{width:min(500px,100%);height:auto;position:relative;z-index:2;filter:drop-shadow(0 35px 34px rgba(0,0,0,.35))}
+    .hero-badge.b5{left:2%;bottom:2%}.hero-badge.b6{right:1%;top:53%}
+    @media(max-width:1180px){.macro-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.number-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    @media(max-width:900px){.direction-map{grid-template-columns:1fr}.direction-arrow{transform:rotate(90deg)}.org-chart,.structure-patterns{grid-template-columns:1fr}.macro-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.number-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:560px){.macro-grid,.number-grid{grid-template-columns:1fr}.mission-top{display:block}.mission-score{margin-top:13px}.hero-badge.b5,.hero-badge.b6{display:none}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+<header class="topbar"><div class="topbar-inner">
+  <button aria-expanded="false" aria-label="Abrir navegação" class="icon-btn mobile-menu" id="menuBtn" type="button"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+  <a class="brand" href="#inicio"><span aria-hidden="true" class="brand-mark"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3.3 8.6-7 10-3.7-1.4-7-5-7-10V6l7-3z"></path><path d="M8 12h8M12 8v8"></path></svg></span><span class="brand-copy"><strong>Lei de Organização Básica da PMMA</strong><small>Arts. 49 e 50 • Órgãos de assessoramento</small></span></a>
+  <div class="top-progress" aria-label="Progresso de leitura"><div class="top-progress-row"><span>Progresso</span><strong id="progressText">0%</strong></div><div class="progress-track"><div class="progress-bar" id="progressBar"></div></div></div>
+  <div class="toolbar">
+    <button aria-label="Alternar tema" class="icon-btn" id="themeBtn" title="Alternar tema (D)" type="button"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"></path></svg></button>
+    <button aria-label="Abrir explicações" class="icon-btn" id="expandBtn" title="Abrir explicações" type="button"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3m13 5h3a2 2 0 0 0 2-2v-3"></path></svg></button>
+    <button aria-label="Imprimir material" class="icon-btn" id="printBtn" title="Imprimir (P)" type="button"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 14h12v7H6z"></path></svg></button>
+  </div>
+</div></header>
+<div class="shell">
+  <aside class="sidebar" id="sidebar" aria-label="Navegação do material">
+    <div class="sidebar-label">Lei seca imersiva</div><h2>Arts. 49 e 50</h2>
+    <div class="search-wrap"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.2-3.2"></path></svg><input aria-label="Buscar no material" class="search-input" id="searchInput" placeholder="Buscar órgão, verbo ou artigo…" type="search"/></div>
+    <nav><ul class="nav-list">
+      <li><a class="nav-link active" href="#inicio">Visão geral e cronômetro</a></li>
+      <li><a class="nav-link" href="#macro">Lógica da estrutura</a></li>
+      <li><a class="nav-link" href="#art49">Art. 49 — caput e incisos</a></li>
+      <li><a class="nav-link" href="#colegiados">§§ 1º e 2º — colegiados</a></li>
+      <li><a class="nav-link" href="#assessorias">§§ 3º a 7º — assessorias</a></li>
+      <li><a class="nav-link" href="#comissoes">§§ 8º a 12 — comissões</a></li>
+      <li><a class="nav-link" href="#art50">Art. 50 — Secretaria-Executiva</a></li>
+      <li><a class="nav-link" href="#padroes">Quadros de memorização</a></li>
+      <li><a class="nav-link" href="#revisao">Revisão estratégica</a></li>
+      <li><a class="nav-link" href="#quiz">Missão CEBRASPE</a></li>
+    </ul></nav>
+    <div class="sidebar-footer"><strong>CURSO PROF. THIAGO OLIVEIRA</strong><br/>Foco total na PMMA<br/><span class="ig-highlight">@PROFTHOLIVEIRA</span><br/><br/>Atalhos: <span class="kbd">/</span> buscar, <span class="kbd">D</span> tema, <span class="kbd">P</span> imprimir.</div>
+  </aside>
+
+  <main id="conteudo">
+    <section class="section panel hero" id="inicio" data-title="Visão geral e cronômetro">
+      <div class="panel-body hero-grid">
+        <div>
+          <div class="eyebrow">Curso Prof. Thiago Oliveira • PMMA 2026</div>
+          <h1>Órgãos de <span>assessoramento</span></h1>
+          <p class="hero-lead">Lei nº 12.896/2026, arts. 49 e 50: lei seca integral, comentários técnicos, relação com a direção geral e setorial, quadros de revisão e missão final com 20 itens de Certo ou Errado.</p>
+          <div class="focus-card" aria-label="Cronômetro de estudo">
+            <div class="focus-top"><div><div class="focus-kicker">Cronômetro de missão</div><h2>Bloco de leitura focada</h2></div><div class="timer-ring" id="timerRing" aria-hidden="true">F</div></div>
+            <div class="timer-display" id="timerDisplay" role="timer" aria-live="polite">25:00</div>
+            <div class="timer-controls"><button class="primary" id="timerStart" type="button">Iniciar</button><button id="timerPause" type="button">Pausar</button><button id="timerReset" type="button">Reiniciar</button></div>
+            <div class="timer-presets" aria-label="Duração do foco"><button class="active" data-minutes="25" type="button">25 min</button><button data-minutes="50" type="button">50 min</button><button data-minutes="90" type="button">90 min</button></div>
+            <div class="timer-status" id="timerStatus">Rota sugerida: visão macro → lei seca → comentários → missão final.</div>
+          </div>
+          <div class="hero-actions"><a class="btn btn-primary" href="#macro">Iniciar missão <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-secondary" href="#quiz">Ir às questões <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></a></div>
+          <div class="hero-meta"><span class="pill"><b>Arts. 49–50</b> integrais</span><span class="pill"><b>12</b> órgãos</span><span class="pill"><b>20</b> itens C/E</span><span class="pill"><b>70%</b> para avançar</span></div>
+          <div class="credit-line">Material exclusivo do <strong>Curso Prof. Thiago Oliveira</strong> • <span class="ig-highlight">@PROFTHOLIVEIRA</span></div>
+        </div>
+        <div aria-label="Rede institucional dos órgãos de assessoramento" class="soldier-stage">
+          <svg class="hero-network" role="img" viewBox="0 0 540 620" aria-labelledby="networkTitle networkDesc">
+            <title id="networkTitle">Rede dos órgãos de assessoramento</title><desc id="networkDesc">Diagrama vetorial com a direção geral ao centro e os grupos de assessoramento ao redor.</desc>
+            <defs><linearGradient id="netGold" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#ffdf88"/><stop offset="1" stop-color="#e8bd58"/></linearGradient><linearGradient id="netGreen" x1="0" x2="1"><stop offset="0" stop-color="#57d38c"/><stop offset="1" stop-color="#173326"/></linearGradient><filter id="netGlow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+            <circle cx="270" cy="300" r="185" fill="none" stroke="rgba(232,189,88,.22)" stroke-width="2"/><circle cx="270" cy="300" r="130" fill="none" stroke="rgba(87,211,140,.20)" stroke-width="2" stroke-dasharray="7 9"/>
+            <g stroke="#57d38c" stroke-width="4" opacity=".75"><path d="M270 215L270 117"/><path d="M350 255L440 200"/><path d="M350 345L442 405"/><path d="M190 345L99 405"/><path d="M190 255L100 200"/></g>
+            <g transform="translate(270 300)"><path d="M0-88l70 29v50c0 54-34 94-70 111-36-17-70-57-70-111v-50z" fill="url(#netGreen)" stroke="url(#netGold)" stroke-width="5"/><path d="M0-53l19 38 43 6-31 30 7 43L0 44l-38 20 7-43-31-30 43-6z" fill="url(#netGold)"/><text x="0" y="88" text-anchor="middle" fill="#f5f3ea" font-size="17" font-weight="900">DIREÇÃO-GERAL</text></g>
+            <g font-family="Inter,Arial,sans-serif" text-anchor="middle"><g transform="translate(270 88)"><rect x="-73" y="-31" width="146" height="62" rx="17" fill="#10261c" stroke="#e8bd58" stroke-width="3"/><text y="-3" fill="#ffdf88" font-weight="900" font-size="17">AC + CCSup</text><text y="18" fill="#b9c7be" font-size="12">colegiados superiores</text></g><g transform="translate(455 185)"><rect x="-72" y="-34" width="144" height="68" rx="17" fill="#10261c" stroke="#57d38c" stroke-width="3"/><text y="-5" fill="#ffdf88" font-weight="900" font-size="17">ARI + AAI</text><text y="17" fill="#b9c7be" font-size="12">articulação</text></g><g transform="translate(455 425)"><rect x="-80" y="-34" width="160" height="68" rx="17" fill="#10261c" stroke="#57d38c" stroke-width="3"/><text y="-5" fill="#ffdf88" font-weight="900" font-size="16">AEAJAD + UGI</text><text y="17" fill="#b9c7be" font-size="12">jurídico e integridade</text></g><g transform="translate(85 425)"><rect x="-75" y="-34" width="150" height="68" rx="17" fill="#10261c" stroke="#57d38c" stroke-width="3"/><text y="-5" fill="#ffdf88" font-weight="900" font-size="16">OUV. PM</text><text y="17" fill="#b9c7be" font-size="12">manifestações</text></g><g transform="translate(85 185)"><rect x="-78" y="-34" width="156" height="68" rx="17" fill="#10261c" stroke="#57d38c" stroke-width="3"/><text y="-5" fill="#ffdf88" font-weight="900" font-size="16">COMISSÕES</text><text y="17" fill="#b9c7be" font-size="12">honrarias, uniformes e promoções</text></g></g>
+          </svg>
+          <div class="hero-badge b1"><strong>Art. 49</strong>12 órgãos</div><div class="hero-badge b2"><strong>§ 1º</strong>consultivo e deliberativo</div><div class="hero-badge b3"><strong>§ 2º</strong>estritamente consultivo</div><div class="hero-badge b4"><strong>Art. 50</strong>gestão, suporte e metas</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section panel" id="macro" data-title="Lógica da estrutura">
+      <div class="panel-body">
+        <div class="section-heading"><span class="index">Visão macro • arts. 5º, 6º, 28, 49 e 50</span><h2>Onde o assessoramento se encaixa</h2><p>A aula começa pela arquitetura jurídica. O foco dos arts. 49 e 50 é o assessoramento, mas sua função somente fica clara quando relacionado à direção geral e à direção setorial.</p></div>
+        <div class="macro-grid"><article class="macro-card done"><span class="roman">I</span><h3>Direção</h3><p>Direção geral e direção setorial. Define, desdobra, coordena e fiscaliza políticas institucionais.</p><small>Arts. 6º e 28</small></article><article class="macro-card active"><span class="roman">II</span><h3>Assessoramento</h3><p>Produz manifestações especializadas para auxiliar decisões da direção geral.</p><small>Arts. 49 e 50 • aula atual</small></article><article class="macro-card"><span class="roman">III</span><h3>Apoio</h3><p>Realiza atividades-meio nas áreas indicadas pela lei.</p><small>Art. 51</small></article><article class="macro-card"><span class="roman">IV</span><h3>Execução</h3><p>Comandos de Policiamento de Área e Unidades de Polícia Militar.</p><small>Arts. 69 a 84</small></article><article class="macro-card"><span class="roman">V</span><h3>Correição</h3><p>Corregedoria-Geral e Corregedorias de Área.</p><small>Arts. 85 a 88</small></article></div>
+        <div class="direction-map"><article class="direction-node"><h3>Direção geral</h3><p><b>Comando-Geral, Subcomando-Geral e Estado-Maior Geral.</b> Elabora a política institucional, realiza o planejamento estratégico e exerce a administração superior.</p></article><div class="direction-arrow">→</div><article class="direction-node"><h3>Direção setorial</h3><p><b>Diretorias e Grandes Comandos.</b> As Diretorias desdobram, fiscalizam e aplicam a política; os Grandes Comandos elaboram diretrizes, coordenam e fiscalizam a política operacional.</p></article><div class="direction-arrow">→</div><article class="direction-node"><h3>Assessoramento</h3><p>Presta assessoria, consultoria, recomendação, orientação e nota técnica para <b>auxiliar decisões da direção-geral</b> em assuntos especializados.</p></article></div>
+        <div class="callout alert" style="margin-top:16px"><div class="callout-icon">!</div><div><h3>Nexo jurídico essencial</h3><p>O caput do art. 49 menciona expressamente a <b>direção-geral</b>. A direção setorial aparece diretamente no § 1º porque seus titulares integram o Alto Comando. Já os órgãos de execução entram apenas no nexo do art. 28, § 2º, pois executam as políticas coordenadas e fiscalizadas pelos Grandes Comandos.</p></div></div>
+      </div>
+    </section>
+
+    <section class="section panel" id="art49" data-title="Art. 49 — caput e incisos">
+      <div class="panel-body">
+        <div class="section-heading"><span class="index">Art. 49 • caput e incisos I a XII</span><h2>Conceito, destinatário e rol dos órgãos</h2><p>O caput responde a três perguntas: o que fazem, para quem fazem e em que tipo de matéria atuam.</p></div>
+        <div class="annotated-law">
+          <article class="law-unit caput"><div class="law-text"><span class="law-ref">Art. 49</span>Os órgãos de assessoramento são responsáveis por prestar <mark>assessoria, consultoria, recomendação e orientação técnica e política</mark> e a <mark>expedir nota técnica</mark>, para auxiliar as decisões dos órgãos de <mark>direção-geral</mark> em assuntos especializados e compreendem:</div><div class="prof-comment"><div class="comment-badge">A49</div><div class="comment-copy"><strong>Cinco formas de manifestação e um destinatário literal</strong><p>As formas de atuação expressamente previstas são: <b>assessoria, consultoria, recomendação, orientação técnica e política</b> e <b>expedição de nota técnica</b>. A finalidade indicada no caput é auxiliar as decisões dos órgãos de <b>direção-geral</b> em assuntos especializados.</p></div></div></article>
+        </div>
+        <div class="verb-cloud"><span>ASSESSORIA</span><span>CONSULTORIA</span><span>RECOMENDAÇÃO</span><span>ORIENTAÇÃO TÉCNICA E POLÍTICA</span><span>NOTA TÉCNICA</span></div>
+        <div class="section-heading" style="margin-top:26px"><span class="index">Rol literal</span><h2 style="font-size:clamp(1.45rem,2.5vw,2.2rem)">Os 12 órgãos</h2><p>A ordem abaixo preserva os incisos I a XII do art. 49.</p></div>
+        <div class="literal-list"><div class="literal-row"><b>I</b><p>Alto Comando (AC);</p></div><div class="literal-row"><b>II</b><p>Conselho Consultivo (CCSup);</p></div><div class="literal-row"><b>III</b><p>Assessoria de Relações Institucionais (ARI);</p></div><div class="literal-row"><b>IV</b><p>Assessoria de Assuntos Institucionais (AAI);</p></div><div class="literal-row"><b>V</b><p>Assessoria Especial de Apoio Jurídico-administrativo (AEAJAD);</p></div><div class="literal-row"><b>VI</b><p>Unidade de Gestão de Integridade e Compliance (UGI);</p></div><div class="literal-row"><b>VII</b><p>Ouvidoria da Polícia Militar - Ouv. PM;</p></div><div class="literal-row"><b>VIII</b><p>Comissão Permanente de Comendas e Honrarias (CPCH);</p></div><div class="literal-row"><b>IX</b><p>Comissão Permanente de Uniformes (CPU);</p></div><div class="literal-row"><b>X</b><p>Comissão de Promoção de Oficiais (CPO);</p></div><div class="literal-row"><b>XI</b><p>Comissão de Promoção de Praças (CPP);</p></div><div class="literal-row"><b>XII</b><p>Comissões e Conselhos Temporários (CCT).</p></div></div>
+        <div class="org-chart"><article class="org-column"><div class="org-label">Colegiados superiores</div><h3>Incisos I e II</h3><ul><li>Alto Comando — AC</li><li>Conselho Consultivo — CCSup</li></ul></article><article class="org-column"><div class="org-label">Assessorias e unidade</div><h3>Incisos III a VII</h3><ul><li>ARI</li><li>AAI</li><li>AEAJAD</li><li>UGI</li><li>Ouvidoria da Polícia Militar</li></ul></article><article class="org-column"><div class="org-label">Comissões e conselhos</div><h3>Incisos VIII a XII</h3><ul><li>CPCH</li><li>CPU</li><li>CPO</li><li>CPP</li><li>CCT</li></ul></article></div>
+      </div>
+    </section>
+
+    <section class="section panel" id="colegiados" data-title="§§ 1º e 2º — colegiados superiores">
+      <div class="panel-body">
+        <div class="section-heading"><span class="index">Art. 49, §§ 1º e 2º</span><h2>Alto Comando e Conselho Consultivo Superior</h2><p>Os dois são colegiados superiores, mas têm composição, objeto e natureza jurídica diferentes.</p></div>
+        <div class="annotated-law">
+          <article class="law-unit "><div class="law-text"><span class="law-ref">§ 1º</span>O Alto Comando (AC), é <mark>órgão máximo de assessoramento</mark> da Corporação, formado pelo Comandante-Geral, que o preside, pelo Subcomandante-Geral, pelo Chefe do Estado-Maior Geral, pelo Corregedor-Geral e pelos titulares dos órgãos de direção setorial, cabendo-lhes, em caráter <mark>consultivo e deliberativo</mark>, manifestar-se sobre o orçamento anual, as reformas, os projetos de lei, a expedição de atos normativos e a promoção ao último posto, mediante instrumentos legais específicos.</div><div class="prof-comment"><div class="comment-badge">1º</div><div class="comment-copy"><strong>Órgão máximo, composição de cinco grupos e cinco matérias</strong><p>Preside o <b>Comandante-Geral</b>. Integram também o Subcomandante-Geral, o Chefe do Estado-Maior Geral, o Corregedor-Geral e os titulares da direção setorial. A natureza é dupla: <b>consultiva e deliberativa</b>.</p><p>As cinco matérias expressas são orçamento anual, reformas, projetos de lei, expedição de atos normativos e promoção ao último posto. O dispositivo termina com a condição “mediante instrumentos legais específicos”.</p></div></div></article>
+          <article class="law-unit "><div class="law-text"><span class="law-ref">§ 2º</span>O Conselho Consultivo Superior (CCSup) é órgão de consulta de alto nível do Comando-Geral, formado pelo Comandante-Geral, que o preside, pelos Subcomandante-Geral, Chefe do Estado-Maior Geral e pelos <mark>Coronéis da ativa que exerceram o cargo de Comandante-Geral</mark> da Corporação, funcionando como fórum de debates sobre temas complexos de interesse institucional, com natureza <mark>estritamente consultiva</mark>, e reúne-se mediante convocação de seu Presidente.</div><div class="prof-comment"><div class="comment-badge">2º</div><div class="comment-copy"><strong>Consulta de alto nível e natureza estritamente consultiva</strong><p>O CCSup também é presidido pelo Comandante-Geral, mas sua composição não inclui o Corregedor-Geral nem os titulares da direção setorial. Em seu lugar, entram os Coronéis <b>da ativa</b> que exerceram o cargo de Comandante-Geral.</p><p>Seu funcionamento é como fórum de debates sobre temas complexos de interesse institucional, com natureza <b>estritamente consultiva</b>, reunindo-se mediante convocação do Presidente.</p></div></div></article>
+        </div>
+        <div class="compare" style="margin-top:18px"><article class="compare-card gold"><span class="tag">Alto Comando</span><h3>Consultivo e deliberativo</h3><p>Órgão máximo de assessoramento. Inclui Corregedor-Geral e titulares da direção setorial. Manifesta-se sobre cinco matérias expressas.</p></article><div class="compare-vs">×</div><article class="compare-card"><span class="tag">CCSup</span><h3>Estritamente consultivo</h3><p>Fórum de debates de alto nível. Inclui Coronéis da ativa que já exerceram o Comando-Geral.</p></article></div>
+        <div class="number-grid"><article class="number-card"><strong>5</strong><span>grupos na composição do AC</span></article><article class="number-card"><strong>5</strong><span>matérias do AC</span></article><article class="number-card"><strong>4</strong><span>grupos na composição do CCSup</span></article><article class="number-card"><strong>2</strong><span>naturezas do AC</span></article><article class="number-card"><strong>1</strong><span>natureza do CCSup</span></article></div>
+        <div class="case-study" style="margin-top:18px"><div class="case-head"><div><h3>Exemplo didático</h3><p>Proposta hipotética de reforma da estrutura da PMMA.</p></div><span class="case-tag">Nexo com direção setorial</span></div><div class="case-body"><p>Em uma análise dessa natureza, os integrantes do Alto Comando podem apresentar informações relacionadas às respectivas áreas de atuação. O exemplo ajuda a visualizar a composição prevista no § 1º, sem ampliar as competências enumeradas no dispositivo.</p></div></div>
+      </div>
+    </section>
+
+    <section class="section panel" id="assessorias" data-title="§§ 3º a 7º — assessorias e unidade">
+      <div class="panel-body">
+        <div class="section-heading"><span class="index">Art. 49, §§ 3º a 7º</span><h2>Assessorias, integridade e Ouvidoria</h2><p>Cinco órgãos compartilham o mesmo padrão estrutural: chefia e secretaria-executiva. O que muda é a competência finalística.</p></div>
+        <div class="annotated-law">
+          <article class="law-unit "><div class="law-text"><span class="law-ref">§ 3º</span>A Assessoria de Relações Institucionais - ARI, é responsável pela <mark>articulação política e estratégica</mark> da Corporação junto aos Poderes, competindo-lhe a prospecção e a captação de recursos, bem como a viabilização de parcerias e convênios de interesse institucional, possuindo as seguintes unidades administrativas:<span class="law-paragraph">I- chefia;</span><span class="law-paragraph">II - secretaria - executiva.</span></div><div class="prof-comment"><div class="comment-badge">3º</div><div class="comment-copy"><strong>ARI: Poderes, recursos, parcerias e convênios</strong><p>A ARI atua junto aos Poderes. Seus verbos e objetos mais cobrados são <b>prospecção e captação de recursos</b> e <b>viabilização de parcerias e convênios</b> de interesse institucional.</p><p>Exemplo: identificar fonte de recurso para modernização institucional e articular a viabilização da parceria correspondente.</p></div></div></article>
+          <article class="law-unit "><div class="law-text"><span class="law-ref">§ 4º</span>A Assessoria de Assuntos Institucionais (AAI), é responsável para atuar na <mark>interlocução com as assessorias militares dos poderes e das demais instituições públicas</mark> para tratar de assuntos de interesse da corporação, possuindo as seguintes unidades administrativas:<span class="law-paragraph">I- chefia;</span><span class="law-paragraph">II - secretaria - executiva.</span></div><div class="prof-comment"><div class="comment-badge">4º</div><div class="comment-copy"><strong>AAI: interlocução com assessorias militares</strong><p>A AAI não recebe, neste parágrafo, a competência de captar recursos. Seu núcleo é a interlocução com <b>assessorias militares</b> dos Poderes e das demais instituições públicas.</p><p>Exemplo: encaminhar e acompanhar assunto institucional entre a PMMA e a assessoria militar de outro Poder.</p></div></div></article>
+          <article class="law-unit "><div class="law-text"><span class="law-ref">§ 5º</span>A Assessoria Especial de Apoio Jurídico-administrativo (AEAJAD), é responsável pelo <mark>assessoramento técnico e jurídico</mark> da Corporação, competindo-lhe assessorar o Comando-Geral em assuntos jurídicos, bem como coordenar e supervisionar as atividades de consultoria e suporte legal no âmbito da corporação, possuindo as seguintes unidades administrativas:<span class="law-paragraph">I- chefia;</span><span class="law-paragraph">II - secretaria - executiva.</span></div><div class="prof-comment"><div class="comment-badge">5º</div><div class="comment-copy"><strong>AEAJAD: assessorar, coordenar e supervisionar</strong><p>O dispositivo concentra o suporte jurídico da Corporação: assessora o Comando-Geral em assuntos jurídicos e <b>coordena e supervisiona</b> consultoria e suporte legal.</p><p>Exemplo: analisar juridicamente proposta de ato normativo e organizar o suporte legal necessário à decisão do Comando-Geral.</p></div></div></article>
+          <article class="law-unit "><div class="law-text"><span class="law-ref">§ 6º</span>Unidade de Gestão de Integridade (UGI), é responsável pela <mark>implementação, coordenação e monitoramento do Programa de Integridade</mark> no âmbito da Corporação, competindo-lhe a promoção da ética, da transparência, da gestão de riscos e da prevenção e combate à corrupção e a outros desvios de conduta, possuindo as seguintes unidades administrativas:<span class="law-paragraph">I- chefia;</span><span class="law-paragraph">II - secretaria - executiva.</span></div><div class="prof-comment"><div class="comment-badge">6º</div><div class="comment-copy"><strong>UGI: programa de integridade e prevenção</strong><p>Três verbos estruturam o Programa de Integridade: <b>implementar, coordenar e monitorar</b>. A competência material alcança ética, transparência, gestão de riscos e prevenção e combate à corrupção e a outros desvios.</p><p>Exemplo: mapear risco de conflito de interesses e propor controles preventivos.</p></div></div></article>
+          <article class="law-unit "><div class="law-text"><span class="law-ref">§ 7º</span>A Ouvidoria da Polícia Militar (Ouv. PM), é responsável por <mark>receber, analisar e encaminhar</mark> reclamações, sugestões e elogios relacionados à atuação da Polícia Militar a fim de garantir a transparência e responsabilidade institucional, possuindo as seguintes unidades administrativas:<span class="law-paragraph">I- chefia;</span><span class="law-paragraph">II - secretaria-executiva.</span></div><div class="prof-comment"><div class="comment-badge">7º</div><div class="comment-copy"><strong>Ouvidoria: receber, analisar e encaminhar</strong><p>Os três verbos devem ser memorizados na ordem. A Ouvidoria trabalha com <b>reclamações, sugestões e elogios</b> relacionados à atuação da PMMA.</p><p>O parágrafo não lhe atribui julgar infrações ou aplicar sanções. Exemplo: receber manifestação de cidadão, analisá-la e encaminhá-la ao setor competente.</p></div></div></article>
+        </div>
+        <div class="compare" style="margin-top:18px"><article class="compare-card gold"><span class="tag">ARI</span><h3>Relações institucionais</h3><p>Poderes, articulação política e estratégica, prospecção e captação de recursos, parcerias e convênios.</p></article><div class="compare-vs">×</div><article class="compare-card"><span class="tag">AAI</span><h3>Assuntos institucionais</h3><p>Interlocução com assessorias militares dos Poderes e das demais instituições públicas.</p></article></div>
+        <div class="formula">PADRÃO DOS §§ 3º A 7º = CHEFIA + SECRETARIA-EXECUTIVA</div>
+      </div>
+    </section>
+
+    <section class="section panel" id="comissoes" data-title="§§ 8º a 12 — comissões e conselhos">
+      <div class="panel-body">
+        <div class="section-heading"><span class="index">Art. 49, §§ 8º a 12</span><h2>Honrarias, uniformes, promoções e temas temporários</h2><p>Os cinco órgãos deste bloco possuem presidência e vice-presidência, membros natos, efetivos e suplentes, e secretaria.</p></div>
+        <div class="annotated-law">
+          <article class="law-unit "><div class="law-text"><span class="law-ref">§ 8º</span>A Comissão Permanente de Comendas e Honrarias (CPCH), é responsável por <mark>apreciar, analisar, deliberar e julgar</mark> as propostas de concessão e as condições para uso e perda das medalhas no âmbito da Polícia Militar, conforme legislação específica, possuindo as seguintes unidades administrativas:<span class="law-paragraph">I- presidência e vice-presidência;</span><span class="law-paragraph">II - membros natos, efetivos e suplentes;</span><span class="law-paragraph">III - Secretaria.</span></div><div class="prof-comment"><div class="comment-badge">8º</div><div class="comment-copy"><strong>CPCH: quatro verbos e legislação específica</strong><p>A comissão aprecia, analisa, delibera e julga propostas de concessão e condições para uso e perda de medalhas. A atuação deve observar <b>legislação específica</b>.</p><p>Exemplo: examinar proposta de medalha e verificar se os requisitos legais para concessão estão presentes.</p></div></div></article>
+          <article class="law-unit "><div class="law-text"><span class="law-ref">§ 9º</span>A Comissão Permanente de Uniformes (CPU), é responsável por <mark>formular, coordenar, fiscalizar e executar</mark> a política de padronização, uso, controle, compra e venda de uniformes, apetrechos, acessórios, distintivos, insígnias e/ou condecorações da corporação, possuindo as seguintes unidades administrativas:<span class="law-paragraph">I- presidência e vice-presidência;</span><span class="law-paragraph">II - membros natos, efetivos e suplentes;</span><span class="law-paragraph">III - secretaria.</span></div><div class="prof-comment"><div class="comment-badge">9º</div><div class="comment-copy"><strong>CPU: política completa de padronização e controle</strong><p>Além de formular, coordenar e fiscalizar, a CPU também <b>executa</b> a política. O objeto legal é amplo: uniformes, apetrechos, acessórios, distintivos, insígnias e/ou condecorações, inclusive compra e venda.</p><p>O uso do verbo executar não altera sua classificação legal como órgão de assessoramento.</p></div></div></article>
+          <article class="law-unit "><div class="law-text"><span class="law-ref">§ 10</span>A Comissão de Promoção de Oficiais (CPO), é responsável pela <mark>análise, classificação e recomendação</mark> das promoções dos oficiais da corporação, presidida pelo <mark>Comandante-Geral</mark> da Polícia Militar, possuindo as seguintes unidades administrativas:<span class="law-paragraph">I- presidência e vice-presidência;</span><span class="law-paragraph">II - membros natos, efetivos e suplentes;</span><span class="law-paragraph">III - secretaria.</span></div><div class="prof-comment"><div class="comment-badge">10</div><div class="comment-copy"><strong>CPO: oficiais, três operações e presidência do Comandante-Geral</strong><p>A CPO realiza a <b>análise, a classificação e a recomendação</b> das promoções dos oficiais. A presidência é atribuída ao <b>Comandante-Geral</b>. O § 10 não emprega o verbo promover.</p></div></div></article>
+          <article class="law-unit "><div class="law-text"><span class="law-ref">§ 11</span>A Comissão de Promoção de Praças (CPP), é responsável por <mark>analisar e recomendar</mark> a promoção de praças e cuja principal atribuição é avaliar o mérito e a capacidade dos praças para ocupar cargos de maior responsabilidade na Polícia Militar, sendo presidida pelo <mark>Subcomandante geral</mark>, possuindo as seguintes unidades administrativas:<span class="law-paragraph">I- presidência e vice-presidência;</span><span class="law-paragraph">II - membros natos, efetivos e suplentes;</span><span class="law-paragraph">III - secretaria.</span></div><div class="prof-comment"><div class="comment-badge">11</div><div class="comment-copy"><strong>CPP: praças, mérito, capacidade e presidência do Subcomandante-Geral</strong><p>A CPP analisa e recomenda a promoção de <b>praças</b>. Sua principal atribuição é avaliar mérito e capacidade para cargos de maior responsabilidade. A presidência é do <b>Subcomandante-Geral</b>.</p><p>A lei não inclui, neste parágrafo, o verbo “classificar”, que aparece expressamente na CPO.</p></div></div></article>
+          <article class="law-unit "><div class="law-text"><span class="law-ref">§ 12</span>As comissões e os conselhos temporários (CCT), órgãos de assessoramento para <mark>temas específicos</mark> da Corporação, compostos por membros com qualificação técnica pertinente à matéria, sendo extintos <mark>ao término do prazo estabelecido ou quando atingida sua finalidade</mark>, possuindo as seguintes unidades administrativas:<span class="law-paragraph">I- presidência e vice-presidência;</span><span class="law-paragraph">II - membros natos, efetivos e suplentes;</span><span class="law-paragraph">III - secretaria.</span></div><div class="prof-comment"><div class="comment-badge">12</div><div class="comment-copy"><strong>CCT: especialidade, qualificação e duas causas alternativas de extinção</strong><p>Os CCT tratam de temas específicos e são compostos por membros com qualificação técnica pertinente à matéria. A extinção ocorre ao <b>término do prazo estabelecido</b> ou quando for <b>atingida sua finalidade</b>.</p></div></div></article>
+        </div>
+        <div class="compare" style="margin-top:18px"><article class="compare-card gold"><span class="tag">CPO</span><h3>Oficiais</h3><p>Análise, classificação e recomendação. Presidência do Comandante-Geral.</p></article><div class="compare-vs">×</div><article class="compare-card"><span class="tag">CPP</span><h3>Praças</h3><p>Análise e recomendação; avalia mérito e capacidade. Presidência do Subcomandante-Geral.</p></article></div>
+        <div class="formula">PADRÃO DOS §§ 8º A 12 = PRESIDÊNCIA/VICE + MEMBROS + SECRETARIA</div>
+      </div>
+    </section>
+
+    <section class="section panel" id="art50" data-title="Art. 50 — Secretaria-Executiva">
+      <div class="panel-body">
+        <div class="section-heading"><span class="index">Art. 50</span><h2>A unidade de gestão e suporte</h2><p>O art. 50 dá conteúdo jurídico à Secretaria-Executiva mencionada nos §§ 3º a 7º.</p></div>
+        <div class="annotated-law"><article class="law-unit caput"><div class="law-text"><span class="law-ref">Art. 50</span>A Secretaria-Executiva é unidade responsável pela <mark>gestão, suporte administrativo e operacional</mark> dos órgãos de assessoramento, bem como pelo <mark>monitoramento das metas</mark> necessárias à execução das competências finalísticas dos órgãos.</div><div class="prof-comment"><div class="comment-badge">A50</div><div class="comment-copy"><strong>Gestão, suporte e monitoramento de metas</strong><p>O art. 50 atribui à Secretaria-Executiva a <b>gestão</b>, o <b>suporte administrativo e operacional</b> e o <b>monitoramento das metas</b> necessárias à execução das competências finalísticas dos órgãos.</p><p>Exemplo didático: no apoio à ARI, a Secretaria-Executiva pode organizar documentos, reuniões, prazos e metas relacionados às atividades do órgão.</p></div></div></article></div>
+        <div class="direction-map"><article class="direction-node"><h3>Competência finalística</h3><p>É a atividade própria do órgão: captar recursos, prestar apoio jurídico, gerir integridade, receber manifestações etc.</p></article><div class="direction-arrow">+</div><article class="direction-node"><h3>Secretaria-Executiva</h3><p>Organiza a gestão, presta suporte administrativo e operacional e monitora metas.</p></article><div class="direction-arrow">=</div><article class="direction-node"><h3>Execução organizada</h3><p>A competência finalística é realizada com acompanhamento, organização e apoio.</p></article></div>
+        <div class="number-grid"><article class="number-card"><strong>5</strong><span>órgãos com Secretaria-Executiva</span></article><article class="number-card"><strong>3</strong><span>eixos: gestão, suporte e metas</span></article><article class="number-card"><strong>2</strong><span>tipos de suporte: administrativo e operacional</span></article><article class="number-card"><strong>1</strong><span>unidade definida no art. 50</span></article><article class="number-card"><strong>5</strong><span>órgãos dos §§ 3º a 7º com Secretaria-Executiva</span></article></div>
+      </div>
+    </section>
+
+    <section class="section panel" id="padroes" data-title="Quadros de memorização">
+      <div class="panel-body">
+        <div class="section-heading"><span class="index">Memorização sem distorcer a lei</span><h2>Três padrões estruturais</h2><p>Em vez de decorar doze estruturas separadas, memorize os três padrões e depois associe cada órgão à sua competência.</p></div>
+        <div class="structure-patterns"><article class="pattern-card green"><h3>Padrão 1 — sem unidades fixadas</h3><p><strong>AC e CCSup.</strong><br/>Os §§ 1º e 2º descrevem composição e funcionamento, mas não enumeram unidades administrativas.</p></article><article class="pattern-card gold"><h3>Padrão 2 — duas unidades</h3><p><strong>ARI, AAI, AEAJAD, UGI e Ouv. PM.</strong><br/>I — chefia;<br/>II — secretaria-executiva.</p></article><article class="pattern-card blue"><h3>Padrão 3 — três unidades</h3><p><strong>CPCH, CPU, CPO, CPP e CCT.</strong><br/>I — presidência e vice-presidência;<br/>II — membros natos, efetivos e suplentes;<br/>III — secretaria.</p></article></div>
+        <table class="cheat-table" style="margin-top:18px"><thead><tr><th>Órgão</th><th>Núcleo literal da competência</th><th>Ponto de prova</th></tr></thead><tbody><tr><td>AC</td><td>Órgão máximo; manifestação consultiva e deliberativa.</td><td>Composição e cinco matérias.</td></tr><tr><td>CCSup</td><td>Consulta de alto nível; fórum de debates.</td><td>Estritamente consultivo e ex-Comandantes-Gerais da ativa.</td></tr><tr><td>ARI</td><td>Articulação junto aos Poderes; recursos, parcerias e convênios.</td><td>Não confundir com AAI.</td></tr><tr><td>AAI</td><td>Interlocução com assessorias militares.</td><td>Não recebe captação de recursos no § 4º.</td></tr><tr><td>AEAJAD</td><td>Assessoramento técnico e jurídico; consultoria e suporte legal.</td><td>Assessora o Comando-Geral.</td></tr><tr><td>UGI</td><td>Programa de Integridade; ética, transparência e riscos.</td><td>Implementa, coordena e monitora.</td></tr><tr><td>Ouv. PM</td><td>Receber, analisar e encaminhar.</td><td>Reclamações, sugestões e elogios.</td></tr><tr><td>CPCH</td><td>Comendas, honrarias e medalhas.</td><td>Aprecia, analisa, delibera e julga.</td></tr><tr><td>CPU</td><td>Política de uniformes e itens relacionados.</td><td>Formula, coordena, fiscaliza e executa.</td></tr><tr><td>CPO</td><td>Promoções de oficiais.</td><td>Classifica; preside o Comandante-Geral.</td></tr><tr><td>CPP</td><td>Promoções de praças.</td><td>Mérito e capacidade; preside o Subcomandante-Geral.</td></tr><tr><td>CCT</td><td>Temas específicos.</td><td>Extinção por prazo ou finalidade.</td></tr></tbody></table>
+        <div class="callout alert" style="margin-top:16px"><div class="callout-icon">!</div><div><h3>Secretaria-Executiva não é secretaria simples</h3><p>Os órgãos dos §§ 3º a 7º possuem <b>secretaria-executiva</b>, definida no art. 50. Os órgãos dos §§ 8º a 12 possuem apenas <b>secretaria</b>. A substituição dessas expressões altera a literalidade.</p></div></div>
+      </div>
+    </section>
+
+    <section class="section panel" id="revisao" data-title="Revisão estratégica">
+      <div class="panel-body">
+        <div class="section-heading"><span class="index">Revisão estratégica</span><h2>O que deve ficar automático</h2><p>Tente responder mentalmente e clique no cartão para conferir.</p></div>
+        <div class="flash-grid">
+          <article class="flashcard" tabindex="0"><div class="flash-inner"><div class="flash-face flash-front"><small>CAPUT</small><h3>Quem recebe o auxílio do assessoramento?</h3><p class="flash-hint">Clique para virar</p></div><div class="flash-face flash-back"><h3>Órgãos de direção-geral</h3><p>Em assuntos especializados.</p></div></div></article>
+          <article class="flashcard" tabindex="0"><div class="flash-inner"><div class="flash-face flash-front"><small>§ 1º</small><h3>Natureza do Alto Comando?</h3><p class="flash-hint">Clique para virar</p></div><div class="flash-face flash-back"><h3>Consultiva e deliberativa</h3><p>É o órgão máximo de assessoramento.</p></div></div></article>
+          <article class="flashcard" tabindex="0"><div class="flash-inner"><div class="flash-face flash-front"><small>§ 2º</small><h3>Natureza do CCSup?</h3><p class="flash-hint">Clique para virar</p></div><div class="flash-face flash-back"><h3>Estritamente consultiva</h3><p>Fórum de debates de alto nível.</p></div></div></article>
+          <article class="flashcard" tabindex="0"><div class="flash-inner"><div class="flash-face flash-front"><small>ARI × AAI</small><h3>Onde está a captação de recursos?</h3><p class="flash-hint">Clique para virar</p></div><div class="flash-face flash-back"><h3>Na ARI</h3><p>A AAI faz interlocução com assessorias militares.</p></div></div></article>
+          <article class="flashcard" tabindex="0"><div class="flash-inner"><div class="flash-face flash-front"><small>CPO × CPP</small><h3>Quem preside cada comissão?</h3><p class="flash-hint">Clique para virar</p></div><div class="flash-face flash-back"><h3>CPO: Comandante-Geral</h3><p>CPP: Subcomandante-Geral.</p></div></div></article>
+          <article class="flashcard" tabindex="0"><div class="flash-inner"><div class="flash-face flash-front"><small>CCT</small><h3>Quando se extingue?</h3><p class="flash-hint">Clique para virar</p></div><div class="flash-face flash-back"><h3>Prazo OU finalidade</h3><p>São causas alternativas.</p></div></div></article>
+          <article class="flashcard" tabindex="0"><div class="flash-inner"><div class="flash-face flash-front"><small>OUVIDORIA</small><h3>Quais são os três verbos?</h3><p class="flash-hint">Clique para virar</p></div><div class="flash-face flash-back"><h3>Receber, analisar e encaminhar</h3><p>Reclamações, sugestões e elogios.</p></div></div></article>
+          <article class="flashcard" tabindex="0"><div class="flash-inner"><div class="flash-face flash-front"><small>ART. 50</small><h3>Qual é o tripé da Secretaria-Executiva?</h3><p class="flash-hint">Clique para virar</p></div><div class="flash-face flash-back"><h3>Gestão + suporte + metas</h3><p>Suporte administrativo e operacional; monitoramento de metas.</p></div></div></article>
+        </div>
+        <div class="formula">AC = CONSULTIVO + DELIBERATIVO • CCSup = ESTRITAMENTE CONSULTIVO</div>
+      </div>
+    </section>
+
+    <section class="section panel" id="quiz" data-title="Missão CEBRASPE">
+      <div class="panel-body">
+        <div class="section-heading"><span class="index">Missão final</span><h2>20 itens — Certo ou Errado</h2><p>Os itens foram construídos sobre a redação literal dos arts. 49 e 50. A aprovação exige pelo menos 14 acertos, equivalentes a 70%.</p></div>
+        <div class="mission-board"><div class="mission-top"><div><div class="mission-kicker">Meta operacional</div><h3>Alcance 70% para concluir a missão</h3><p>A correção de cada item aparece imediatamente após a escolha. O resultado geral será revelado somente depois das 20 respostas.</p></div><div class="mission-score"><strong id="missionScore">—</strong><span>resultado final</span></div></div><div class="mission-meter"><div id="missionMeterBar"></div></div><div class="mission-result" id="missionResult" role="status" aria-live="polite"></div></div>
+        <div class="quiz-toolbar"><div class="score">Respondidas: <strong id="answeredValue">0</strong>/20</div><button class="btn btn-secondary" id="resetQuiz" type="button">Reiniciar missão</button></div>
+        <div class="quiz-list" id="quizList"></div>
+        <div class="finalize-row"><button class="btn btn-primary result-button-hidden" id="finalizeQuiz" type="button">VER RESULTADO FINAL</button></div>
+      </div>
+    </section>
+
+    <section class="section panel" id="encerramento" data-title="Encerramento"><div class="panel-body footer-card"><strong>CURSO PROF. THIAGO OLIVEIRA</strong><p>Lei nº 12.896/2026 • Órgãos de assessoramento • Arts. 49 e 50 • Lei seca comentada e missão CEBRASPE</p><div class="signature">Instagram <span>@PROFTHOLIVEIRA</span></div></div></section>
+  </main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+  const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+  const root=document.documentElement, toast=$('#toast');
+  const storage={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}},remove(k){try{localStorage.removeItem(k)}catch{}}};
+  function showToast(m){toast.textContent=m;toast.classList.add('show');clearTimeout(showToast.t);showToast.t=setTimeout(()=>toast.classList.remove('show'),2300)}
+  const themeKey='pmma-assessoramento-49-50-theme';const savedTheme=storage.get(themeKey);if(savedTheme)root.dataset.theme=savedTheme;
+  function toggleTheme(){root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';storage.set(themeKey,root.dataset.theme);showToast(root.dataset.theme==='dark'?'Tema escuro ativado':'Tema claro ativado')}
+  $('#themeBtn').addEventListener('click',toggleTheme);
+  const sidebar=$('#sidebar'),menuBtn=$('#menuBtn');menuBtn.addEventListener('click',()=>{const open=sidebar.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open))});$$('.nav-link').forEach(l=>l.addEventListener('click',()=>{sidebar.classList.remove('open');menuBtn.setAttribute('aria-expanded','false')}));
+  function updateProgress(){const max=document.documentElement.scrollHeight-innerHeight,pct=max>0?Math.min(100,Math.max(0,scrollY/max*100)):0;$('#progressBar').style.width=pct+'%';$('#progressText').textContent=Math.round(pct)+'%'}addEventListener('scroll',updateProgress,{passive:true});addEventListener('resize',updateProgress);updateProgress();
+  const sections=$$('.section[id]'),navLinks=$$('.nav-link');const observer=new IntersectionObserver(entries=>{const visible=entries.filter(e=>e.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];if(!visible)return;navLinks.forEach(l=>l.classList.toggle('active',l.getAttribute('href')==='#'+visible.target.id))},{rootMargin:'-28% 0px -58% 0px',threshold:[0,.15,.4]});sections.forEach(s=>observer.observe(s));
+  const searchInput=$('#searchInput');searchInput.addEventListener('input',()=>{const q=searchInput.value.trim().toLowerCase();sections.forEach((s,i)=>{if(i===0)return;s.classList.toggle('hidden-search',!!q&&!s.textContent.toLowerCase().includes(q))})});
+  $('#expandBtn').addEventListener('click',()=>{const items=$$('details');const open=items.some(i=>!i.open);items.forEach(i=>i.open=open);showToast(open?'Explicações abertas':'Explicações recolhidas')});$('#printBtn').addEventListener('click',()=>window.print());
+
+  let selectedMinutes=25,remaining=selectedMinutes*60,timerInterval=null,running=false;const timerDisplay=$('#timerDisplay'),timerStatus=$('#timerStatus'),timerRing=$('#timerRing');
+  function formatTime(t){const m=Math.floor(t/60),s=t%60;return `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`}function paintTimer(){timerDisplay.textContent=formatTime(remaining);document.title=`${formatTime(remaining)} • PMMA Arts. 49 e 50`}function stopTimer(msg){clearInterval(timerInterval);timerInterval=null;running=false;timerRing.classList.remove('running');if(msg)timerStatus.textContent=msg}function beep(){try{const Ctx=window.AudioContext||window.webkitAudioContext,ctx=new Ctx(),osc=ctx.createOscillator(),gain=ctx.createGain();osc.connect(gain);gain.connect(ctx.destination);osc.frequency.value=880;gain.gain.setValueAtTime(.08,ctx.currentTime);gain.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+.7);osc.start();osc.stop(ctx.currentTime+.72)}catch{}}
+  $('#timerStart').addEventListener('click',()=>{if(running)return;if(remaining<=0)remaining=selectedMinutes*60;running=true;timerRing.classList.add('running');timerStatus.textContent='Foco em andamento. Comece pela visão macro e avance pela lei seca.';timerInterval=setInterval(()=>{remaining--;paintTimer();if(remaining<=0){remaining=0;paintTimer();stopTimer('Bloco concluído. Faça a revisão e inicie a missão final.');beep();showToast('Bloco de estudo concluído!')}},1000)});$('#timerPause').addEventListener('click',()=>stopTimer('Cronômetro pausado.'));$('#timerReset').addEventListener('click',()=>{stopTimer('Cronômetro reiniciado.');remaining=selectedMinutes*60;paintTimer()});$$('.timer-presets button').forEach(b=>b.addEventListener('click',()=>{stopTimer();selectedMinutes=Number(b.dataset.minutes);remaining=selectedMinutes*60;$$('.timer-presets button').forEach(x=>x.classList.toggle('active',x===b));timerStatus.textContent=`Bloco de ${selectedMinutes} minutos selecionado.`;paintTimer()}));paintTimer();
+
+  const quizData=[
+    {q:'Segundo o caput do art. 49, os órgãos de assessoramento prestam assessoria, consultoria, recomendação e orientação técnica e política e expedem nota técnica para auxiliar as decisões dos órgãos de direção-geral em assuntos especializados.',a:true,e:'Certo. O item reproduz a finalidade, o destinatário e as formas de manifestação previstas no caput do art. 49.',r:'Art. 49, caput.'},
+    {q:'Nos termos do caput do art. 49, o assessoramento destina-se expressamente a auxiliar as decisões dos órgãos de direção setorial, constituídos pelas Diretorias e pelos Grandes Comandos.',a:false,e:'Errado. O caput do art. 49 menciona os órgãos de direção-geral, e não os órgãos de direção setorial.',r:'Art. 49, caput.'},
+    {q:'No rol dos incisos do art. 49, a Unidade de Gestão de Integridade e Compliance e a Ouvidoria da Polícia Militar figuram como órgãos de assessoramento.',a:true,e:'Certo. A UGI e a Ouv. PM constam, respectivamente, dos incisos VI e VII.',r:'Art. 49, VI e VII.'},
+    {q:'O Alto Comando é órgão de consulta de alto nível do Comando-Geral, com natureza estritamente consultiva.',a:false,e:'Errado. Essa descrição corresponde ao Conselho Consultivo Superior. O Alto Comando é o órgão máximo de assessoramento e possui caráter consultivo e deliberativo.',r:'Art. 49, §§ 1º e 2º.'},
+    {q:'Integram o Alto Comando o Comandante-Geral, que o preside, o Subcomandante-Geral, o Chefe do Estado-Maior Geral, o Corregedor-Geral e os titulares dos órgãos de direção setorial.',a:true,e:'Certo. A composição está integralmente prevista no § 1º.',r:'Art. 49, § 1º.'},
+    {q:'Compete ao Alto Comando manifestar-se, em caráter consultivo e deliberativo, sobre toda e qualquer promoção de oficiais e praças da Corporação.',a:false,e:'Errado. O § 1º menciona especificamente a promoção ao último posto, além de outras quatro matérias.',r:'Art. 49, § 1º.'},
+    {q:'O orçamento anual, as reformas, os projetos de lei, a expedição de atos normativos e a promoção ao último posto integram o conjunto de matérias sobre as quais o Alto Comando se manifesta mediante instrumentos legais específicos.',a:true,e:'Certo. São as cinco matérias enumeradas no § 1º.',r:'Art. 49, § 1º.'},
+    {q:'O Conselho Consultivo Superior reúne-se automaticamente em periodicidade mensal, independentemente de convocação de seu Presidente.',a:false,e:'Errado. O § 2º afirma que o Conselho se reúne mediante convocação de seu Presidente e não fixa periodicidade mensal.',r:'Art. 49, § 2º.'},
+    {q:'Os Coronéis da ativa que exerceram o cargo de Comandante-Geral da Corporação integram o Conselho Consultivo Superior.',a:true,e:'Certo. A condição de estar na ativa consta expressamente do § 2º.',r:'Art. 49, § 2º.'},
+    {q:'A Assessoria de Relações Institucionais atua na interlocução com as assessorias militares dos Poderes e das demais instituições públicas, enquanto a Assessoria de Assuntos Institucionais realiza a captação de recursos e a viabilização de convênios.',a:false,e:'Errado. O item inverte as competências: captação de recursos, parcerias e convênios pertencem à ARI; a interlocução com assessorias militares pertence à AAI.',r:'Art. 49, §§ 3º e 4º.'},
+    {q:'A Assessoria de Relações Institucionais é responsável pela articulação política e estratégica da Corporação junto aos Poderes, incluindo a prospecção e a captação de recursos e a viabilização de parcerias e convênios de interesse institucional.',a:true,e:'Certo. O item acompanha a literalidade do § 3º.',r:'Art. 49, § 3º.'},
+    {q:'A Assessoria Especial de Apoio Jurídico-administrativo limita-se à elaboração de pareceres, não lhe cabendo coordenar ou supervisionar atividades de consultoria e suporte legal.',a:false,e:'Errado. O § 5º atribui expressamente à AEAJAD coordenar e supervisionar as atividades de consultoria e suporte legal.',r:'Art. 49, § 5º.'},
+    {q:'A Unidade de Gestão de Integridade é responsável pela implementação, coordenação e monitoramento do Programa de Integridade no âmbito da Corporação.',a:true,e:'Certo. Esses são os três verbos empregados no § 6º.',r:'Art. 49, § 6º.'},
+    {q:'À Ouvidoria da Polícia Militar compete receber, analisar, julgar e aplicar sanções em decorrência de reclamações relacionadas à atuação da Polícia Militar.',a:false,e:'Errado. O § 7º utiliza os verbos receber, analisar e encaminhar; não lhe atribui julgar ou aplicar sanções.',r:'Art. 49, § 7º.'},
+    {q:'A Comissão Permanente de Comendas e Honrarias aprecia, analisa, delibera e julga as propostas de concessão e as condições para uso e perda de medalhas, conforme legislação específica.',a:true,e:'Certo. O item reproduz os quatro verbos e o objeto do § 8º.',r:'Art. 49, § 8º.'},
+    {q:'A Comissão Permanente de Uniformes formula e fiscaliza a política de padronização de uniformes, mas a lei exclui de sua competência a execução dessa política e as operações de compra e venda.',a:false,e:'Errado. O § 9º inclui formular, coordenar, fiscalizar e executar, além de abranger compra e venda.',r:'Art. 49, § 9º.'},
+    {q:'A Comissão de Promoção de Oficiais realiza a análise, a classificação e a recomendação das promoções dos oficiais e é presidida pelo Comandante-Geral da Polícia Militar.',a:true,e:'Certo. São a competência e a presidência expressamente previstas no § 10.',r:'Art. 49, § 10.'},
+    {q:'A Comissão de Promoção de Praças é presidida pelo Comandante-Geral e possui, entre suas atribuições expressas, classificar os candidatos à promoção.',a:false,e:'Errado. A CPP é presidida pelo Subcomandante-Geral e o § 11 não emprega o verbo classificar.',r:'Art. 49, § 11.'},
+    {q:'As comissões e os conselhos temporários são compostos por membros com qualificação técnica pertinente à matéria e extinguem-se ao término do prazo estabelecido ou quando atingida sua finalidade.',a:true,e:'Certo. As duas causas de extinção são alternativas, ligadas pela conjunção “ou”.',r:'Art. 49, § 12.'},
+    {q:'A Secretaria-Executiva exerce diretamente as competências finalísticas dos órgãos de assessoramento, substituindo-os na articulação institucional, no assessoramento jurídico e na gestão de integridade.',a:false,e:'Errado. O art. 50 atribui à Secretaria-Executiva gestão, suporte administrativo e operacional e monitoramento de metas, não a substituição das competências finalísticas.',r:'Art. 50.'}
+  ];
+  const quizKey='pmma-assessoramento-49-50-quiz-v2';let saved={};try{saved=JSON.parse(storage.get(quizKey)||'{}')}catch{saved={}}let quizState=saved.answers||{},finalized=!!saved.finalized;const quizList=$('#quizList');
+  function persist(){storage.set(quizKey,JSON.stringify({answers:quizState,finalized}))}
+  function scoreNow(){return quizData.reduce((sum,item,i)=>sum+(quizState[i]===item.a?1:0),0)}
+  function renderQuiz(){
+    const answered=Object.keys(quizState).length,score=scoreNow();
+    quizList.innerHTML=quizData.map((item,i)=>{
+      const answer=quizState[i],has=answer!==undefined,correct=has&&answer===item.a;
+      const explanation=item.e.replace(/^(Certo|Errado)\.\s*/, '');
+      const correctValue=item.a?'CERTO':'ERRADO';
+      const trueClass=answer===true?`selected ${correct?'correct-choice':'incorrect-choice'}`:'';
+      const falseClass=answer===false?`selected ${correct?'correct-choice':'incorrect-choice'}`:'';
+      return `<article class="quiz-item ${has?'answered '+(correct?'correct':'incorrect'):''}" data-index="${i}"><div class="quiz-q"><span class="quiz-num">${String(i+1).padStart(2,'0')}</span><p>${item.q}</p></div><div class="quiz-actions"><button class="quiz-btn ${trueClass}" type="button" data-value="true" ${has||finalized?'disabled':''}>CERTO</button><button class="quiz-btn ${falseClass}" type="button" data-value="false" ${has||finalized?'disabled':''}>ERRADO</button></div><div class="feedback ${has?'show':''} ${correct?'ok':'no'}">${has?`${correct?'✓ ACERTOU.':'✕ ERROU.'} Gabarito: <b>${correctValue}</b>. ${explanation} <b>Fundamento: ${item.r}</b>`:''}</div></article>`;
+    }).join('');
+    $$('.quiz-btn',quizList).forEach(btn=>btn.addEventListener('click',()=>{if(finalized)return;const index=Number(btn.closest('.quiz-item').dataset.index);if(quizState[index]!==undefined)return;quizState[index]=btn.dataset.value==='true';persist();renderQuiz()}));
+    $('#answeredValue').textContent=answered;
+    const finalButton=$('#finalizeQuiz');finalButton.classList.toggle('result-button-hidden',answered!==quizData.length||finalized);
+    const pct=finalized?Math.round(score/quizData.length*100):0;$('#missionScore').textContent=finalized?pct+'%':'—';$('#missionMeterBar').style.width=finalized?pct+'%':'0%';
+    const result=$('#missionResult');
+    if(finalized){const pass=score>=14;result.className=`mission-result show ${pass?'pass':'fail'}`;result.innerHTML=pass?`<strong>MISSÃO CUMPRIDA</strong><p>Você acertou ${score} de 20 itens (${pct}%) e atingiu a meta mínima de 70%. Você pode prosseguir para o próximo conteúdo.</p>`:`<strong>MISSÃO NÃO CONCLUÍDA</strong><p>Você acertou ${score} de 20 itens (${pct}%) e não atingiu a meta mínima de 70%. Revise os arts. 49 e 50 e refaça a missão.</p>`}else{result.className='mission-result';result.innerHTML=''}
+  }
+  $('#finalizeQuiz').addEventListener('click',()=>{if(Object.keys(quizState).length!==quizData.length||finalized)return;finalized=true;persist();renderQuiz();const score=scoreNow();showToast(score>=14?'Missão cumprida!':'Missão não concluída. Revise e tente novamente.');$('#missionResult').scrollIntoView({behavior:'smooth',block:'center'})});
+  $('#resetQuiz').addEventListener('click',()=>{quizState={};finalized=false;storage.remove(quizKey);renderQuiz();showToast('Missão reiniciada')});renderQuiz();
+  $$('.flashcard').forEach(card=>{const flip=()=>card.classList.toggle('flipped');card.addEventListener('click',flip);card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}})});
+  addEventListener('keydown',e=>{if(e.key==='/'&&!/input|textarea/i.test(document.activeElement.tagName)){e.preventDefault();searchInput.focus()}if(e.key.toLowerCase()==='d'&&!/input|textarea/i.test(document.activeElement.tagName))toggleTheme();if(e.key.toLowerCase()==='p'&&!/input|textarea/i.test(document.activeElement.tagName)){e.preventDefault();window.print()}});
+</script>
+</body>
+</html>
